@@ -43,7 +43,7 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
 
 <table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/bulkupai"><img src="assets/work/bulkupai.svg" width="100%" alt="BulkUp AI website with app download links" /></a>
       <h3>BulkUp AI</h3>
       <p>An iOS nutrition tracker that estimates calories and macros from a meal photo.</p>
@@ -53,9 +53,9 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
   </tr>
 </table>
 
-<table align="right">
+<table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/autovinted"><img src="assets/work/autovinted.svg" width="100%" alt="AutoVinted seller dashboard showing listings, revenue and sales" /></a>
       <h3>AutoVinted</h3>
       <p>A dashboard and Chrome extension for publishing listings across 24 Vinted sites.</p>
@@ -69,7 +69,7 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
 
 <table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/slimqook"><img src="assets/work/slimqook.svg" width="100%" alt="SlimQook homepage featuring a private chef preparing a dish" /></a>
       <h3>SlimQook</h3>
       <p>A private chef’s site with layered photography and support for reduced motion.</p>
@@ -79,9 +79,9 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
   </tr>
 </table>
 
-<table align="right">
+<table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/forever"><img src="assets/work/forever.svg" width="100%" alt="Forever Buy storefront showing the spring furniture collection" /></a>
       <h3>Forever Buy</h3>
       <p>A storefront with Stripe and Razorpay checkout, order tracking and inventory tools.</p>
@@ -95,7 +95,7 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
 
 <table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/rapidchat"><img src="assets/work/rapidchat.svg" width="100%" alt="Account creation screen for RapidChat" /></a>
       <h3>RapidChat</h3>
       <p>Private messaging with photo sharing, live presence and bot protection.</p>
@@ -105,9 +105,9 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
   </tr>
 </table>
 
-<table align="right">
+<table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/sparkai"><img src="assets/work/sparkai.svg" width="100%" alt="SparkAI homepage with AI creation tools" /></a>
       <h3>SparkAI</h3>
       <p>AI tools for drafting articles, editing images and reviewing résumés.</p>
@@ -124,7 +124,7 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
 
 <table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/connectly"><img src="assets/work/connectly.svg" width="100%" alt="Connectly feed with a post editor and suggested accounts" /></a>
       <h3>Connectly</h3>
       <p>A social feed with creator profiles, comments and real-time notifications.</p>
@@ -134,9 +134,9 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
   </tr>
 </table>
 
-<table align="right">
+<table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/connectme"><img src="assets/work/connectme.svg" width="100%" alt="ConnectMe professional feed with connection suggestions" /></a>
       <h3>ConnectMe</h3>
       <p>A professional network for sharing updates and connecting with peers.</p>
@@ -150,7 +150,7 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
 
 <table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/swiftcart"><img src="assets/work/swiftcart.svg" width="100%" alt="SwiftCart electronics storefront and product grid" /></a>
       <h3>SwiftCart</h3>
       <p>An electronics store with saved addresses, flexible checkout and a seller dashboard.</p>
@@ -160,9 +160,9 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
   </tr>
 </table>
 
-<table align="right">
+<table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/verve"><img src="assets/work/verve.svg" width="100%" alt="Verve landing page with a dark dashboard preview" /></a>
       <h3>Verve</h3>
       <p>A SaaS site with editable pricing, integrations, FAQs and a blog.</p>
@@ -176,7 +176,7 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
 
 <table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/vetra"><img src="assets/work/vetra.svg" width="100%" alt="Vetra homepage with a project dashboard preview" /></a>
       <h3>Vetra</h3>
       <p>A responsive site introducing a project management app through animated previews.</p>
@@ -186,9 +186,9 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
   </tr>
 </table>
 
-<table align="right">
+<table align="left">
   <tr>
-    <td width="360">
+    <td width="422">
       <a href="https://naseemkhan.dev/projects/luro"><img src="assets/work/luro.svg" width="100%" alt="Luro marketing dashboard with a performance chart" /></a>
       <h3>Luro</h3>
       <p>A social media dashboard for scheduling posts and comparing campaign results.</p>

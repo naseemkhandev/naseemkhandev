@@ -123,7 +123,7 @@ function assetUrl(path) {
 function linkedImage(href, src, alt, width, mobile) {
   const media = mobile ? '(min-width: 768px)' : '(max-width: 767px)';
   return `<a
-  href="${escape(href)}"><picture><source media="${media}" srcset="assets/ui/empty.svg"/><img src="${assetUrl(src)}" width="${width}%" alt="${escape(alt)}"/></picture></a>`;
+  href="${escape(href)}"><picture><source media="${media}" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="${assetUrl(src)}" width="${width}%" alt="${escape(alt)}"/></picture></a>`;
 }
 
 function card(project, mobile) {

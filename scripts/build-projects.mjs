@@ -34,21 +34,13 @@ const categories = {
   luro: 'Social marketing',
 };
 
-function preview(title, category, screenshot, mobile) {
+// Only the details are typeset here. Screenshots are linked directly from assets/work.
+function renderDetails({ title, id, description, tech }, mobile) {
+  const height = mobile ? 142 : 136;
+  const tagsY = mobile ? 48 : 42;
   const label = mobile
-    ? `<text x="16" y="288" font-size="20" font-weight="bold">${escape(title)}</text>`
-    : `<text x="16" y="280" font-size="15"><tspan font-weight="bold">${escape(title)}</tspan><tspan font-size="12">　·　${escape(category)}</tspan></text>`;
-  return `<clipPath id="preview"><rect x="16" y="14" width="388" height="242.5" rx="8"/></clipPath>
-  <g clip-path="url(#preview)">
-    <svg x="16" y="14" width="388" height="242.5" viewBox="0 0 1200 750">${screenshot}</svg>
-  </g>
-  ${label}`;
-}
-
-function render({ title, id, description, tech }, mobile) {
-  const height = mobile ? 404 : 395;
-  const tagsY = mobile ? 307 : 298;
-  const screenshot = read('assets/work/' + id + '.svg').match(/<image [^>]+\/>/)[0];
+    ? `<text x="12" y="30" font-size="20" font-weight="bold">${escape(title)}</text>`
+    : `<text x="12" y="26" font-size="16"><tspan font-weight="bold">${escape(title)}</tspan><tspan font-size="13">　·　${escape(categories[id])}</tspan></text>`;
   const words = description.split(' ');
   const splits = words.slice(1).map((_, i) => [
     words.slice(0, i + 1).join(' '), words.slice(i + 1).join(' ')
@@ -57,7 +49,7 @@ function render({ title, id, description, tech }, mobile) {
   const lines = description.length <= 38 ? [description] :
     splits.sort((a, b) => longest(a) - longest(b))[0];
   if (longest(lines) > 38) throw Error('Shorten the description for ' + title);
-  let x = 16;
+  let x = 12;
   const badges = tech.map(name => {
     const width = name.length * 8 + 14;
     const badge = `<g transform="translate(${x} ${tagsY})"><rect class="tag" width="${width}" height="22" rx="5"/><text x="7" y="15">${escape(name)}</text></g>`;
@@ -65,44 +57,35 @@ function render({ title, id, description, tech }, mobile) {
     return badge;
   });
   if (x > 411) throw Error('Too many tags for ' + title);
-  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1260" height="${height * 3}" viewBox="0 0 420 ${height}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="${height * 3}" viewBox="0 0 420 ${height}">
   <title>${escape(title)}</title>
   <style>
     text { font-family:Arial,sans-serif; fill:#1f2328 }
-    .surface { fill:#fff; stroke:#d1d9e0 }
     .tag { fill:#eff1f4 }
     .tags text { font-family:monospace; font-size:13px }
     @media (prefers-color-scheme:dark) {
       text { fill:#e6edf3 }
-      .surface { fill:#0d1117; stroke:#343b46 }
       .tag { fill:#252b35 }
     }
   </style>
-  <rect class="surface" x=".5" y=".5" width="419" height="${height-1}"/>
-  ${preview(title, categories[id], screenshot, mobile)}
+  ${label}
   <g class="tags">${badges.join('\n    ')}</g>
-  ${lines.map((line,i) => `<text x="16" y="${tagsY + 50 + i * 21}" font-size="16">${escape(line)}</text>`).join('\n  ')}
+  ${lines.map((line,i) => `<text x="12" y="${tagsY + 50 + i * 21}" font-size="16">${escape(line)}</text>`).join('\n  ')}
 </svg>
 `;
 }
 
-// SVG images cannot contain interactive links in a README. Each action is a
-// separate linked image so GitHub keeps its own destination and keyboard focus.
-function actionImage(label, count) {
-  const width = 420 / count;
-  const file = 'assets/ui/' + label.toLowerCase().replaceAll(' ', '-') + (count === 1 ? '-full' : '') + '.svg';
-  const live = label.startsWith('Live ');
-  write(file, `<svg xmlns="http://www.w3.org/2000/svg" width="${width*3}" height="144" viewBox="0 0 ${width} 48">
+// Separate text links keep each destination clickable in both responsive layouts.
+function linkLabel(label, percent, separator) {
+  const width = 420 * percent / 100;
+  const file = 'assets/ui/' + label.toLowerCase().replaceAll(' ', '-') + (percent === 100 ? '-full' : '') + '.svg';
+  write(file, `<svg xmlns="http://www.w3.org/2000/svg" width="${width * 3}" height="120" viewBox="0 0 ${width} 40">
   <style>
-    rect { fill:${live ? '#f5f1ff' : '#fff'}; stroke:#d1d9e0 }
-    text { fill:#6030b5; font:600 16px Arial,sans-serif }
-    @media (prefers-color-scheme:dark) {
-      rect { fill:${live ? '#201839' : '#121720'}; stroke:#343b46 }
-      text { fill:#cbb4ff }
-    }
+    text { fill:#0969da; font:16px Arial,sans-serif }
+    @media (prefers-color-scheme:dark) { text { fill:#58a6ff } }
   </style>
-  <rect x=".5" y=".5" width="${width-1}" height="47"/>
-  <text x="50%" y="30" text-anchor="middle">${escape(label)} ↗</text>
+${separator ? '<text x="0" y="20" style="fill:#8b949e">·</text>' : ''}
+  <text x="${separator ? 16 : 12}" y="20">${escape(label)}</text>
 </svg>
 `);
   return file;
@@ -114,27 +97,35 @@ function linkedImage(href, src, alt, width, mobile) {
   href="${escape(href)}"><picture><source media="${media}" srcset="assets/ui/empty.svg"/><img src="${src}" width="${width}%" alt="${escape(alt)}"/></picture></a>`;
 }
 
-function body(project, mobile) {
+function screenshot({ id, title, actions }, mobile) {
+  return linkedImage(actions[0].href, 'assets/work/' + id + '.svg',
+    title + ' screenshot', mobile ? 100 : 50, mobile);
+}
+
+function details(project, mobile) {
   const { title, id, description, tech, actions } = project;
   const src = 'assets/cards/' + (mobile ? 'mobile/' : '') + id + '.svg';
-  write(src, render(project, mobile));
+  write(src, renderDetails(project, mobile));
   return linkedImage(actions[0].href, src, [title, description, tech.join(', ')].join(' — '), mobile ? 100 : 50, mobile);
 }
 
 function footer({ title, actions }, mobile) {
-  return actions.map(({ href, label }) => linkedImage(href,
-    actionImage(label, actions.length), title + ' — ' + label,
-    (mobile ? 100 : 50) / actions.length, mobile)).join('');
+  return actions.map(({ href, label }, index) => {
+    const share = actions.length === 1 ? 100 : [26, 74][index];
+    return linkedImage(href, linkLabel(label, share, index > 0),
+      title + ' — ' + label, mobile ? share : share / 2, mobile);
+  }).join('');
 }
 
 function grid(items) {
-  // Keep adjacent images together without whitespace between the links.
+  // On desktop, render both screenshots, both descriptions, then both sets of links.
+  // No whitespace between inline images so each row adds up to exactly 100%.
   const rows = [];
+  const parts = [screenshot, details, footer];
   for (let i = 0; i < items.length; i += 2) {
     const pair = items.slice(i, i + 2);
-    const desktop = pair.map(p => body(p, false)).join('') +
-      pair.map(p => footer(p, false)).join('');
-    const phone = pair.map(p => body(p, true) + footer(p, true));
+    const desktop = parts.flatMap(part => pair.map(p => part(p, false))).join('');
+    const phone = pair.map(p => parts.map(part => part(p, true)).join(''));
     rows.push(phone[0] + desktop + (phone[1] || ''));
   }
   return '<p>' + rows.join('') + '</p>\n\n';

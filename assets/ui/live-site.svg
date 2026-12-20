@@ -1,12 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="144" viewBox="0 0 210 48">
+<svg xmlns="http://www.w3.org/2000/svg" width="932.4000000000001" height="120" viewBox="0 0 310.8 40">
   <style>
-    rect { fill:#f5f1ff; stroke:#d1d9e0 }
-    text { fill:#6030b5; font:600 16px Arial,sans-serif }
-    @media (prefers-color-scheme:dark) {
-      rect { fill:#201839; stroke:#343b46 }
-      text { fill:#cbb4ff }
-    }
+    text { fill:#0969da; font:16px Arial,sans-serif }
+    @media (prefers-color-scheme:dark) { text { fill:#58a6ff } }
   </style>
-  <rect x=".5" y=".5" width="209" height="47"/>
-  <text x="50%" y="30" text-anchor="middle">Live site ↗</text>
+<text x="0" y="20" style="fill:#8b949e">·</text>
+  <text x="16" y="20">Live site</text>
 </svg>

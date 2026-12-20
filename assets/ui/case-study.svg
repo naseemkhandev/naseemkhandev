@@ -1,8 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="327.6" height="120" viewBox="0 0 109.2 40">
   <style>
-    text { fill:#0969da; font:16px Arial,sans-serif }
+    text { fill:#0969da; font:15px Arial,sans-serif }
     @media (prefers-color-scheme:dark) { text { fill:#58a6ff } }
   </style>
+  <style>
+    .frame { fill:none; stroke:#d1d9e0 }
+    @media (prefers-color-scheme:dark) { .frame { stroke:#3d444d } }
+  </style>
+  <path class="frame" d="M0 39.5 H109.2 M.5 0 V40"/>
 
-  <text x="12" y="20">Case study</text>
+  <text x="  <style>
+    .frame { fill:none; stroke:#d1d9e0 }
+    @media (prefers-color-scheme:dark) { .frame { stroke:#3d444d } }
+  </style>
+  <path class="frame" d="M0 39.5 H109.2 M.5 0 V40"/>
+12" y="20">Case study</text>
 </svg>

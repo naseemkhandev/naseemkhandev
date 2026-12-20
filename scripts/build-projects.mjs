@@ -34,9 +34,15 @@ const categories = {
   luro: 'Social marketing',
 };
 
-// Only the details are typeset here. Screenshots are linked directly from assets/work.
-function renderDetails({ title, id, description, tech }, mobile) {
-  const height = mobile ? 142 : 136;
+// Keep the original screenshot and its clipping intact inside a padded 8:5 viewport.
+const border = `<style>
+    .frame { fill:none; stroke:#d1d9e0 }
+    @media (prefers-color-scheme:dark) { .frame { stroke:#3d444d } }
+  </style>`;
+function renderCard({ title, id, description, tech }, mobile) {
+  const screenshot = read(`assets/work/${id}.svg`).trim()
+    .replace('width="1200" height="750" viewBox=', 'x="14" y="8" width="392" height="245" viewBox=');
+  const height = 253 + (mobile ? 142 : 136);
   const tagsY = mobile ? 48 : 42;
   const label = mobile
     ? `<text x="12" y="30" font-size="20" font-weight="bold">${escape(title)}</text>`
@@ -68,24 +74,34 @@ function renderDetails({ title, id, description, tech }, mobile) {
       .tag { fill:#252b35 }
     }
   </style>
+  ${border}
+  <path class="frame" d="M.5 ${height} V.5 H419.5 V${height}"/>
+  ${screenshot}
+  <g transform="translate(0 253)">
   ${label}
   <g class="tags">${badges.join('\n    ')}</g>
   ${lines.map((line,i) => `<text x="12" y="${tagsY + 50 + i * 21}" font-size="16">${escape(line)}</text>`).join('\n  ')}
+  </g>
 </svg>
 `;
 }
 
 // Separate text links keep each destination clickable in both responsive layouts.
-function linkLabel(label, percent, separator) {
+function linkLabel(label, percent, first, last) {
   const width = 420 * percent / 100;
+  const x = first ? 14 : 16;
   const file = 'assets/ui/' + label.toLowerCase().replaceAll(' ', '-') + (percent === 100 ? '-full' : '') + '.svg';
   write(file, `<svg xmlns="http://www.w3.org/2000/svg" width="${width * 3}" height="120" viewBox="0 0 ${width} 40">
   <style>
-    text { fill:#0969da; font:16px Arial,sans-serif }
+    text { fill:#0969da; font:15px Arial,sans-serif }
     @media (prefers-color-scheme:dark) { text { fill:#58a6ff } }
   </style>
-${separator ? '<text x="0" y="20" style="fill:#8b949e">·</text>' : ''}
-  <text x="${separator ? 16 : 12}" y="20">${escape(label)}</text>
+  ${border}
+  <path class="frame" d="M0 39.5 H${width}${first ? ' M.5 0 V40' : ''}${last ? ` M${width - .5} 0 V40` : ''}"/>
+${!first ? '<text x="0" y="20" style="fill:#8b949e">·</text>' : ''}
+  <text x="  ${border}
+  <path class="frame" d="M0 39.5 H${width}${first ? ' M.5 0 V40' : ''}${last ? ` M${width - .5} 0 V40` : ''}"/>
+${!first ? 16 : 12}" y="20">${escape(label)}</text>
 </svg>
 `);
   return file;
@@ -97,31 +113,26 @@ function linkedImage(href, src, alt, width, mobile) {
   href="${escape(href)}"><picture><source media="${media}" srcset="assets/ui/empty.svg"/><img src="${src}" width="${width}%" alt="${escape(alt)}"/></picture></a>`;
 }
 
-function screenshot({ id, title, actions }, mobile) {
-  return linkedImage(actions[0].href, 'assets/work/' + id + '.svg',
-    title + ' screenshot', mobile ? 100 : 50, mobile);
-}
-
-function details(project, mobile) {
+function card(project, mobile) {
   const { title, id, description, tech, actions } = project;
   const src = 'assets/cards/' + (mobile ? 'mobile/' : '') + id + '.svg';
-  write(src, renderDetails(project, mobile));
+  write(src, renderCard(project, mobile));
   return linkedImage(actions[0].href, src, [title, description, tech.join(', ')].join(' — '), mobile ? 100 : 50, mobile);
 }
 
 function footer({ title, actions }, mobile) {
   return actions.map(({ href, label }, index) => {
     const share = actions.length === 1 ? 100 : [26, 74][index];
-    return linkedImage(href, linkLabel(label, share, index > 0),
+    return linkedImage(href, linkLabel(label, share, index === 0, index === actions.length - 1),
       title + ' — ' + label, mobile ? share : share / 2, mobile);
   }).join('');
 }
 
 function grid(items) {
-  // On desktop, render both screenshots, both descriptions, then both sets of links.
+  // On desktop, render both cards, then both sets of links.
   // No whitespace between inline images so each row adds up to exactly 100%.
   const rows = [];
-  const parts = [screenshot, details, footer];
+  const parts = [card, footer];
   for (let i = 0; i < items.length; i += 2) {
     const pair = items.slice(i, i + 2);
     const desktop = parts.flatMap(part => pair.map(p => part(p, false))).join('');

@@ -1,5 +1,6 @@
 // Run node scripts/build-projects.mjs after editing PROJECTS.md or the screenshots.
 import { readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
@@ -104,10 +105,25 @@ ${!first ? '<text x="0" y="20" style="fill:#8b949e">·</text>' : ''}
   return file;
 }
 
+// Pin published artwork to an immutable path. Keep new or edited assets
+// relative until they have a commit that contains their current contents.
+const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
+const revision = git('log', '-1', '--format=%H', '--', 'assets/cards', 'assets/ui');
+const committed = new Map(git('ls-tree', '-r', revision, 'assets/cards', 'assets/ui')
+  .split('\n').map(line => {
+    const [entry, path] = line.split('\t');
+    return [path, entry.split(' ')[2]];
+  }));
+
+function assetUrl(path) {
+  if (committed.get(path) !== git('hash-object', path)) return path;
+  return `https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/${revision}/${path}`;
+}
+
 function linkedImage(href, src, alt, width, mobile) {
   const media = mobile ? '(min-width: 768px)' : '(max-width: 767px)';
   return `<a
-  href="${escape(href)}"><picture><source media="${media}" srcset="assets/ui/empty.svg"/><img src="${src}" width="${width}%" alt="${escape(alt)}"/></picture></a>`;
+  href="${escape(href)}"><picture><source media="${media}" srcset="assets/ui/empty.svg"/><img src="${assetUrl(src)}" width="${width}%" alt="${escape(alt)}"/></picture></a>`;
 }
 
 function card(project, mobile) {

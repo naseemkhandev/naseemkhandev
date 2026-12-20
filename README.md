@@ -61,12 +61,6 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
       <a href="https://naseemkhan.dev/projects/forever">Case study</a> · <a href="https://forever.naseemkhan.dev">Live store</a>
     </td>
   </tr>
-</table>
-
-<details>
-<summary><b>Explore 8 more projects</b> · Messaging, AI tools, social networks, commerce and design</summary>
-
-<table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://naseemkhan.dev/projects/rapidchat"><img src="assets/work/rapidchat.svg" width="100%" alt="Account creation screen for RapidChat" /></a>
@@ -83,6 +77,12 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
       <a href="https://naseemkhan.dev/projects/sparkai">Case study</a> · <a href="https://sparkai.naseemkhan.dev">Live site</a>
     </td>
   </tr>
+</table>
+
+<details>
+<summary><b>Explore more projects</b> · Social networks, commerce and design</summary>
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://naseemkhan.dev/projects/connectly"><img src="assets/work/connectly.svg" width="100%" alt="Connectly feed with a post editor and suggested accounts" /></a>

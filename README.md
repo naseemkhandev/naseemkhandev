@@ -1,260 +1,235 @@
- <!-- <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px"> -->
+<a href="https://naseemkhan.dev">
+  <img src="assets/banner.png" width="100%" alt="Naseem Khan — Full-stack software development and cybersecurity engineering. Application security, DevSecOps and cloud security." />
+</a>
 
-<!-- <h1 align="center"><a href="https://naseemkhan.dev" target="_blank"><img src="https://readme-typing-svg.herokuapp.com?font=Tourney&weight=900&size=30&duration=4000&pause=5000&color=1e90ff&center=true&vCenter=true&repeat=true&random=false&width=600&lines=Hello+%3Ccoders!%2F%3E%2C+I'm+Naseem+Khan" alt="Hey there 🙋‍♂️, I'm Naseem Khan" /></a></h1> -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode.svg" />
-  <img alt="naseemkhandev's GitHub profile" src="./assets/dark_mode.svg" />
-</picture>
-
-  <a href="https://naseemkhan.dev" target="_blank">
-    <img
-      alt="Naseem Khan"
-      src="./assets/banner.png"
-      width="100%"
-    />
-  </a>
-
-<!-- <div align="center" style="margin: 22px 0; display: flex; justify-content: center; align-items: center;">
-  <span style="font-size: 1.4rem; font-weight: bold; display: inline-block; vertical-align: middle;">
-    Hi, I'm Naseem Khan,
-  </span>
-  <span style="display: inline-block; vertical-align: middle;">
-    <img
-      src="https://naseemkhan.dev2.jpg"
-      alt="Naseem Khan"
-      width="80"
-      style="border-radius: 24px; cursor: pointer; margin: 0 15px;"
-    />
-  </span>
-  <span style="font-size: 1.4rem; font-weight: bold; display: inline-block; vertical-align: middle;">
-    a Full Stack Developer based in Pakistan.
-  </span>
-</div> -->
-
-<br/>
-
-<!-- [![Hello programmer Welcome to my profile](https://custom-icon-badges.demolab.com/badge/Hello,Programmer!-Welcome-orange.svg?style=flat&logo=github)](https://github.com/naseemkhandev) -->
-
-<!-- [![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/naseemkhandev) -->
-
-<!-- [![GitHub Streak](https://custom-icon-badges.demolab.com/badge/dynamic/json?logo=fire&logoColor=fff&color=orange&label=github%20streak&query=%24.currentStreak.length&suffix=%20days&url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3Dnaseemkhandev%26type%3Djson)](https://github.com/naseemkhandev) -->
-
-<!-- [![Last Commit](https://custom-icon-badges.demolab.com/github/last-commit/naseemkhandev/naseemkhandev?style=plastic&logo=history)](https://github.com/naseemkhandev/naseemkhandev/commits/master) -->
-
-<!-- [![Awesome Contributors](https://custom-icon-badges.demolab.com/github/contributors/naseemkhandev/naseemkhandev?label=Awesome%20Contributors&style=plastic&logo=heart-fill)](https://github.com/naseemkhandev/naseemkhandev/graphs/contributors) -->
-
-<!-- [![Today's Profile Visitors](https://hits.sh/github.com/naseemkhandev/naseemkhandev.svg?view=today-total&label=Today's%20Profile%20View&extraCount=0&labelColor=fe3757&logo=github)](https://github.com/naseemkhandev) -->
-
-<!-- [![Profile Visitors](https://hits.sh/github.com/naseemkhandev/naseemkhandev.svg?label=Total%20Profile%20View&extraCount=0&color=fe3757&labelColor=bf11cc&logo=github)](https://github.com/naseemkhandev) -->
-
-<!-- [![GitHub followers](https://custom-icon-badges.demolab.com/github/followers/naseemkhandev?style=social&logo=followers)](https://github.com/naseemkhandev?tab=followers) -->
-
-<!-- [![LeetCode](https://img.shields.io/badge/dynamic/json?style=for-the-badge&labelColor=black&color=%23ffa116&label=Solved&query=solvedOverTotal&url=https%3A%2F%2Fleetcode-badge.vercel.app%2Fapi%2Fusers%2Fnaseemkhandev&logo=leetcode&logoColor=yellow)](https://leetcode.com/naseemkhandev/) -->
-
-<!-- [![wakatime](https://wakatime.com/badge/user/8821fc28-7662-4c43-9766-efd845f8957f.svg?style=for-the-badge)](https://wakatime.com/@naseemkhandev) -->
-
-<!-- [![wakatime](https://wakatime.com/badge/user/8821fc28-7662-4c43-9766-efd845f8957f.svg?style=for-the-badge)](https://naseemkhan.dev) -->
-
-<!-- &#8287;&#8287; -->
-
-<!-- <a href="https://www.linkedin.com/in/naseemkhann" target="_blank"><img alt="LinkedIn" align="right" width="40" src="./assets/linkedin.svg" /></a>
-<a href="https://x.com/naseemkhandev" target="_blank"><img alt="X/Twitter" align="right" width="40" src="./assets/twitter.svg" /></a>
-<a href="https://github.com/naseemkhandev" target="_blank"><img alt="Github" align="right" width="40" src="./assets/github.svg" /></a> -->
-
-[![Visits Badge](https://komarev.com/ghpvc/?username=naseemkhandev&label=Profile%20views&color=red&style=for-the-badge)](https://naseemkhan.dev)
-<a href="https://x.com/naseemkhandev" target="_blank"><img align="right" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Twitter/twitter2.svg" alt="Naseem Khan | Twitter" ></img></a>
-<a href="https://www.linkedin.com/in/naseemkhann" target="_blank"><img align="right" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin2.svg" alt="Naseem Khan | Linkedin" /></a>
-<a href="https://github.com/naseemkhandev" target="_blank"><img align="right" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github2.svg" alt="Naseem Khan | GitHub" /></a>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<a href="https://naseemkhan.dev" target="_blank"><img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='250'></a>
-
-<h3>A Full Stack Engineer</h3>
-
-- 🔭 I'm currently working on [naseemkhan.dev](https://naseemkhan.dev)
-
-- 🌱 I'm currently learning **AI/ML**
-
-- 👨‍💻 All of my projects are available at [https://naseemkhan.dev/projects](https://naseemkhan.dev/projects)
-
-- 🛠️ I enjoy building side projects and experimenting with new technologies.
-
-- 💬 Ask me about **React.js, Next.js, Typescript, Framer Motion, Node.js**
-
-- 📫 How to reach me **<hello@naseemkhan.dev>**
-
-<br/>
-
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="20"> &ensp; <b> Things I code with</b>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
-
-<p align="left">
-<!-- <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,react,tailwind,figma,notion,npm,git,github,nodejs,express,prisma,postgres,supabase,mongodb,postman,vscode,webstorm,vercel,vite,powershell,bash,linux,mysql,md,firebase,cloudflare,java,c,py"/> -->
-
-[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,nextjs,tailwind,framer,radix,figma,notion,reactrouter,markdown,biome,nodejs,expressjs,redis,postgresql,mongodb,prisma,drizzle,betterauth,turborepo,reactquery,zustand,stripe,expo,groq,sentry,pnpm,bun,git,github,githubactions,vercel,docker,nginx,aws,cloudflare,python,n8n&theme=dark&titles=true)](https://naseemkhan.dev)
-
-  <!-- jest -->
-</p>
-📊<b> Weekly development breakdown</b>
-
-```txt
-Total Time: 41 hrs 2 mins
-
-TypeScript   36 hrs 1 min    ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣀⣀⣀   86.80 %
-JSON         1 hr 46 mins    ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   04.26 %
-JavaScript   1 hr 28 mins    ⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   03.54 %
-Other        28 mins         ⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.14 %
-CSS          21 mins         ⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   00.85 %
-```
-
-<!--
-## 🚀 Languages and Tools
-
-### 👉 Front-end
-
-<p>
-<img alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-<img alt="Vue.js" src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vue-dot-js&logoColor=%234FC08D"/>
-<img alt="Angular" src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"/>
-<img alt="Svelte" src="https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white"/>
-<img alt="Redux" src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white"/>
-<img alt="Next JS" src="https://img.shields.io/badge/nextjs-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img alt="RxJS" src="https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white" />
-<img alt="Vue.js" src="https://img.shields.io/badge/vuex-%2335495e.svg?style=for-the-badge&logo=vuex&logoColor=%234FC08D"/>
-<img alt="Pwa" src="https://img.shields.io/badge/pwa-%23593d88.svg?style=for-the-badge&logo=pwa&logoColor=white"/>
-<img alt="React Native" src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-<img alt="GraphQL Client" src="https://img.shields.io/badge/graphql%20Client-%23563D7C.svg?style=for-the-badge&logo=graphql&logoColor=white"/>
-<img alt="NuxtJS" src="https://img.shields.io/badge/NuxtJS-black.svg?style=for-the-badge&logo=Nuxt.JS&logoColor=white"/>
-<img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-<img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-<img alt="SASS" src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white"/>
-<img alt="Bootstrap" src="https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img alt="TailwindCSS" src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img alt="Material UI" src="https://img.shields.io/badge/materialui-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white"/>
-<img alt="jQuery" src="https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white"/>
-<img alt="Webpack" src="https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black" />
+<p align="center">
+  <a href="https://naseemkhan.dev"><img src="https://img.shields.io/badge/Portfolio-naseemkhan.dev-7036D9?style=for-the-badge&amp;labelColor=100442" alt="Portfolio at naseemkhan.dev" /></a>
+  <a href="https://linkedin.com/in/naseemkhann"><img src="https://img.shields.io/badge/LinkedIn-Naseem_Khan-6030BC?style=for-the-badge&amp;labelColor=100442" alt="Naseem Khan on LinkedIn" /></a>
+  <a href="mailto:hello@naseemkhan.dev"><img src="https://img.shields.io/badge/Email-Say_hello-5125AC?style=for-the-badge&amp;labelColor=100442" alt="Email hello@naseemkhan.dev" /></a>
 </p>
 
-### 👉 Back-end
+# Naseem Khan
 
-<p>
-<img alt="NodeJS" src="https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node-dot-js&logoColor=white"/>
-<img alt="Express.js" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
-<img alt="NestJS" src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" />
-<img alt="Fastify" src="https://img.shields.io/badge/fastify-%1212234E.svg?style=for-the-badge&logo=fastify&logoColor=white" />
-<img alt="GraphQL Server" src="https://img.shields.io/badge/graphql%20Server-%23563D7C.svg?style=for-the-badge&logo=graphql&logoColor=white"/>
+I’m a full-stack developer based in Rawalpindi, Pakistan, with 3+ years of experience building web and mobile apps. At **Visric Technologies**, I work on restaurant and healthcare software. I also built and published [BulkUp AI](https://apps.apple.com/app/id6778008524), an iOS app that turns a meal photo into a nutrition log.
+
+I’m particularly interested in **application security, DevSecOps and cloud security**, from enforcing permissions in APIs to automating checks before deployment.
+
+[Projects](#featured-projects) · [Client work](#client-work) · [Stack](#stack) · [Engineering notes](#engineering-notes) · [Collaborate](#lets-collaborate)
+
+## Engineering at Visric
+
+<img src="assets/impact.svg" width="100%" alt="Across Visric platforms, 1,000+ daily active users, 40% lower API response time and 50% shorter deployments." />
+
+I joined Visric as a frontend developer in December 2023 and moved into full-stack development in March 2025. My work spans **Craiveco** for restaurants and **Ultra Healers** for healthcare.
+
+- **Restaurant operations.** I connected Craiveco’s customer app, staff dashboard and owner portal with Socket.IO. Routing orders directly to kitchen displays reduced service delays by **30%**.
+- **Access control.** I used Firebase Authentication and JWTs to enforce separate permissions for administrators, managers and users.
+- **Performance and delivery.** I shortened API response times by tuning database queries and Express middleware. Docker, automated tests and CI/CD cut deployment time in half.
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/bulkupai"><img src="assets/work/bulkupai.svg" width="100%" alt="BulkUp AI website with app download links" /></a>
+      <h3>BulkUp AI</h3>
+      <p>Snap a meal photo to estimate calories and macros, then log it with one tap. The iOS app tracks daily nutrition in real time.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>Convex</code> <code>OpenAI Vision</code></p>
+      <a href="https://naseemkhan.dev/projects/bulkupai">Web case study</a> · <a href="https://naseemkhan.dev/projects/bulkupaimobile">Mobile case study</a> · <a href="https://apps.apple.com/app/id6778008524">App Store</a> · <a href="https://bulkupai.com">Website</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/autovinted"><img src="assets/work/autovinted.svg" width="100%" alt="AutoVinted seller dashboard showing listings, revenue and sales" /></a>
+      <h3>AutoVinted</h3>
+      <p>I built a dashboard that flags spreadsheet errors before import and a Chrome extension that publishes listings across 24 regional Vinted sites.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code> <code>Manifest V3</code></p>
+      <a href="https://naseemkhan.dev/projects/autovinted">Case study</a> · <a href="https://vinted-seller-automation-dashboard.vercel.app">Live dashboard</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/slimqook"><img src="assets/work/slimqook.svg" width="100%" alt="SlimQook homepage featuring a private chef preparing a dish" /></a>
+      <h3>SlimQook</h3>
+      <p>A private chef’s website with layered photography and scroll animations that respect visitors’ reduced-motion settings.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+      <a href="https://naseemkhan.dev/projects/slimqook">Case study</a> · <a href="https://slimqook.naseemkhan.dev">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/forever"><img src="assets/work/forever.svg" width="100%" alt="Forever Buy storefront showing the spring furniture collection" /></a>
+      <h3>Forever Buy</h3>
+      <p>Shoppers can pay with Stripe or Razorpay and track orders. Store managers use a separate dashboard to manage inventory and fulfillment.</p>
+      <p><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Docker</code></p>
+      <a href="https://naseemkhan.dev/projects/forever">Case study</a> · <a href="https://forever.naseemkhan.dev">Live store</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Explore 8 more projects</b> · Messaging, AI tools, social networks, commerce and design</summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/rapidchat"><img src="assets/work/rapidchat.svg" width="100%" alt="Account creation screen for RapidChat" /></a>
+      <h3>RapidChat</h3>
+      <p>A one-to-one chat app for messages and photos. Socket.IO tracks who’s online, while Arcjet limits requests and filters bots.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Socket.IO</code> <code>MongoDB</code></p>
+      <a href="https://naseemkhan.dev/projects/rapidchat">Case study</a> · <a href="https://rapidchat.naseemkhan.dev">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/sparkai"><img src="assets/work/sparkai.svg" width="100%" alt="SparkAI homepage with AI creation tools" /></a>
+      <h3>SparkAI</h3>
+      <p>Users can draft articles, generate images, remove backgrounds and get résumé feedback. Clerk manages access to free and paid tools.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Gemini</code> <code>Clerk</code></p>
+      <a href="https://naseemkhan.dev/projects/sparkai">Case study</a> · <a href="https://sparkai.naseemkhan.dev">Live site</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/connectly"><img src="assets/work/connectly.svg" width="100%" alt="Connectly feed with a post editor and suggested accounts" /></a>
+      <h3>Connectly</h3>
+      <p>A social feed where people follow creators, publish posts and get real-time notifications when others join the conversation.</p>
+      <p><code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Clerk</code></p>
+      <a href="https://naseemkhan.dev/projects/connectly">Case study</a> · <a href="https://connectly.naseemkhan.dev">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/connectme"><img src="assets/work/connectme.svg" width="100%" alt="ConnectMe professional feed with connection suggestions" /></a>
+      <h3>ConnectMe</h3>
+      <p>A professional network where members build profiles, connect with peers and share updates. A notification feed tracks activity across their network.</p>
+      <p><code>React</code> <code>Express</code> <code>MongoDB</code> <code>React Query</code></p>
+      <a href="https://naseemkhan.dev/projects/connectme">Case study</a> · <a href="https://connectme.naseemkhan.dev">Live site</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/swiftcart"><img src="assets/work/swiftcart.svg" width="100%" alt="SwiftCart electronics storefront and product grid" /></a>
+      <h3>SwiftCart</h3>
+      <p>An electronics store with saved addresses, card payments and cash on delivery. Sellers manage products and orders from a dedicated dashboard.</p>
+      <p><code>Next.js</code> <code>MongoDB</code> <code>Stripe</code> <code>Inngest</code></p>
+      <a href="https://naseemkhan.dev/projects/swiftcart">Case study</a> · <a href="https://swiftcart.naseemkhan.dev">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/verve"><img src="assets/work/verve.svg" width="100%" alt="Verve landing page with a dark dashboard preview" /></a>
+      <h3>Verve</h3>
+      <p>A reusable SaaS website with pricing, integrations and a blog. Teams can update features, plans and FAQs without editing React components.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>shadcn/ui</code> <code>Framer Motion</code></p>
+      <a href="https://naseemkhan.dev/projects/verve">Case study</a> · <a href="https://verve.naseemkhan.dev">Live site</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/vetra"><img src="assets/work/vetra.svg" width="100%" alt="Vetra homepage with a project dashboard preview" /></a>
+      <h3>Vetra</h3>
+      <p>A responsive landing page for a fictional project management app. Animated sections introduce the workspace and its team collaboration features.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+      <a href="https://naseemkhan.dev/projects/vetra">Case study</a> · <a href="https://vetra.naseemkhan.dev">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://naseemkhan.dev/projects/luro"><img src="assets/work/luro.svg" width="100%" alt="Luro marketing dashboard with a performance chart" /></a>
+      <h3>Luro</h3>
+      <p>A social media marketing interface that brings post scheduling and performance charts together so teams can compare results across platforms.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>shadcn/ui</code></p>
+      <a href="https://naseemkhan.dev/projects/luro">Case study</a> · <a href="https://luro.naseemkhan.dev">Live site</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+[View all projects →](https://naseemkhan.dev/projects)
+
+## Client work
+
+From August 2024 to March 2026, I delivered **10+ freelance projects** through Upwork and Fiverr. I earned **Top Rated** status on Upwork with a **100% Job Success Score**.
+
+| Product | What I built |
+| --- | --- |
+| [WebSamurais](https://websamurais.com) | Three subscription tiers with monthly and annual Stripe billing, plus a customer dashboard for invoices, files and support tickets. |
+| [Ilmi Pro](https://ilmipro.com) | Learning games across four subjects in three languages, with 30 levels and a dashboard where parents can track progress. |
+| [Tekiyo](https://tekiyo.fr) | A multilingual, 14-step project brief with PDF export and a separate dashboard for managing projects. |
+
+## Stack
+
+<!-- Logos from https://skillicons.dev and https://shields.io -->
+<table>
+  <tr>
+    <td width="130"><b>Languages</b></td>
+    <td>
+      <img src="assets/stack/languages.svg" alt="TypeScript, JavaScript" title="TypeScript, JavaScript" />
+    </td>
+  </tr>
+  <tr>
+    <td width="130"><b>Frontend</b></td>
+    <td>
+      <img src="assets/stack/frontend.svg" alt="React, Next.js, Redux, Tailwind CSS, Vite" title="React, Next.js, Redux, Tailwind CSS, Vite" />
+    </td>
+  </tr>
+  <tr>
+    <td width="130"><b>Mobile</b></td>
+    <td>
+      <img src="assets/stack/react.svg" alt="React Native" title="React Native" />
+      <img src="assets/stack/expo.svg" alt="Expo" title="Expo" />
+    </td>
+  </tr>
+  <tr>
+    <td width="130"><b>Backend</b></td>
+    <td>
+      <img src="assets/stack/backend.svg" alt="Node.js, Express, NestJS, Apache Kafka, NGINX" title="Node.js, Express, NestJS, Apache Kafka, NGINX" />
+      <img src="assets/stack/socketdotio.svg" alt="Socket.IO" title="Socket.IO" />
+    </td>
+  </tr>
+  <tr>
+    <td width="130"><b>Data</b></td>
+    <td>
+      <img src="assets/stack/data.svg" alt="PostgreSQL, MongoDB, Redis, Supabase, Prisma" title="PostgreSQL, MongoDB, Redis, Supabase, Prisma" />
+      <img src="assets/stack/convex.svg" alt="Convex" title="Convex" />
+    </td>
+  </tr>
+  <tr>
+    <td width="130"><b>Auth &amp; validation</b></td>
+    <td>
+      <img src="assets/stack/firebase.svg" alt="Firebase Auth" title="Firebase Auth" />
+      <img src="assets/stack/clerk.svg" alt="Clerk" title="Clerk" />
+      <img src="assets/stack/jsonwebtokens.svg" alt="JWT" title="JWT" />
+      <img src="assets/stack/zod.svg" alt="Zod" title="Zod" />
+    </td>
+  </tr>
+  <tr>
+    <td width="130"><b>Cloud &amp; DevOps</b></td>
+    <td>
+      <img src="assets/stack/cloud.svg" alt="Docker, AWS, GitHub Actions, Vercel, Cloudflare, Git" title="Docker, AWS, GitHub Actions, Vercel, Cloudflare, Git" />
+    </td>
+  </tr>
+  <tr>
+    <td width="130"><b>AI</b></td>
+    <td>
+      <img src="assets/stack/openai.svg" alt="OpenAI API" title="OpenAI API" />
+      <img src="assets/stack/googlegemini.svg" alt="Google Gemini" title="Google Gemini" />
+    </td>
+  </tr>
+  <tr>
+    <td width="130"><b>Automation</b></td>
+    <td>
+      <img src="assets/stack/n8n.svg" alt="n8n" title="n8n" />
+      <img src="assets/stack/googlechrome.svg" alt="Chrome Manifest V3" title="Chrome Manifest V3" />
+    </td>
+  </tr>
+</table>
+
+## Education and community
+
+I earned a **BS in Computer Science** from Pir Mehr Ali Shah Arid Agriculture University Rawalpindi in 2025. As a volunteer with the Aridian Array Software Society, I organized and hosted hands-on workshops for students. At Visric, I’ve also mentored junior developers on building reusable React components.
+
+[View certifications and training in AWS, MongoDB, React and NestJS →](https://naseemkhan.dev/certificates)
+
+## Engineering notes
+
+- [Building a real-time multiplayer cursor canvas](https://naseemkhan.dev/blogs/building-a-real-time-multiplayer-cursor-canvas) — How to sync cursors across browsers with React, WebSockets and Zustand.
+- [Next.js vs. Remix vs. Astro](https://naseemkhan.dev/blogs/next-js-vs-remix-vs-astro-the-ultimate-matrix) — How I compare frameworks when choosing one for a web project.
+
+## Let's collaborate
+
+I’m open to collaborating on **web and mobile apps, developer tools and workflow automation**. Tell me what you’re building and which part you’d like to tackle together.
+
+<p align="center">
+  <a href="mailto:hello@naseemkhan.dev">hello@naseemkhan.dev</a> · <a href="https://linkedin.com/in/naseemkhann">LinkedIn</a> · <a href="https://naseemkhan.dev">naseemkhan.dev</a>
 </p>
-
-### 👉 Programming Language
-
-<p>
-<img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-<img alt="TypeScript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img alt="Go" src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white"/>
-<img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white"/>
-<img alt="C" src="https://img.shields.io/badge/C-%235C6BC0.svg?style=for-the-badge&logo=java&logoColor=white"/>
-<img alt="PHP" src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white"/>
-</p>
-
-### 👉 Database
-
-<p>
-<img alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img alt="MySQL" src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img alt="Postgres" src ="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img alt="Redis" src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white"/>
-<img alt="neo4j" src ="https://img.shields.io/badge/neo4j-%2307405e.svg?style=for-the-badge&logo=neo4j&logoColor=white"/>
-</p>
-
-### 👉 Unit Testing
-
-<p>
-<img alt="Testing-Library" src="https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white"/>
-<img alt="Jest" src="https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white"/>
-<img alt="Mocha" src="https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white"/>
-</p>
-
-### 👉 Version Control
-
-<p>
-<img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-<img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-<img alt="GitLab" src="https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white"/>
-<img alt="Bitbucket" src="https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white"/>
-</p>
-<!--
-### 👉 Others
-<!--
-<p>
-<img alt="Docker" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-<img alt="AWS" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img alt="Azure" src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white"/>
-<img alt="Firebase" src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase"/>
-<img alt="Visual Studio Code" src="https://img.shields.io/badge/VisualStudioCode-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-</p>
- -->
-
-<!--  <h3>Things I code with</h3>  -->
-<!-- <p>
-
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-<!--   <img alt="Webpack" src="https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=white" />  -->
-<!--   <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" /> -->
- <!-- <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-<!--   <img alt="Google Cloud Platform" src="https://img.shields.io/badge/-Google_Cloud_Platform-1a73e8?style=flat-square&logo=google-cloud&logoColor=white" /> -->
-<!--   <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" /> -->
-<!--   <img alt="Insomnia" src="https://img.shields.io/badge/-Insomnia-5849BE?style=flat-square&logo=insomnia&logoColor=white" /> -->
-<!--   <img alt="Apollo" src="https://img.shields.io/badge/-Apollo%20GraphQL-311C87?style=flat-square&logo=apollo-graphql&logoColor=white" /> -->
-<!--   <img alt="Heroku" src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku&logoColor=white" /> -->
-<!--   <img alt="redux" src="https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white" /> -->
-<!--   <img alt="ReactiveX" src="https://img.shields.io/badge/-RxJs-B7178C?style=flat-square&logo=reactivex&logoColor=white" /> -->
-<!--   <img alt="GraphQL" src="https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" /> -->
-<!--   <img alt="Sass" src="https://img.shields.io/badge/-Sass-CC6699?style=flat-square&logo=sass&logoColor=white" /> -->
-<!--   <img alt="Styled Components" src="https://img.shields.io/badge/-Styled_Components-db7092?style=flat-square&logo=styled-components&logoColor=white" /> -->
- <!-- <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<!--   <img alt="NestJs" src="https://img.shields.io/badge/-NestJs-ea2845?style=flat-square&logo=nestjs&logoColor=white" /> -->
-<!--   <img alt="angular" src="https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white" /> -->
- <!-- <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<!--   <img alt="Brave browser" src="https://img.shields.io/badge/-Brave_Browser-FB542B?style=flat-square&logo=brave&logoColor=white" /> -->
-<!--   <img alt="Rollup" src="https://img.shields.io/badge/-Rollup-EC4A3F?style=flat-square&logo=rollup.js&logoColor=white" /> -->
-<!--   <img alt="d3js" src="https://img.shields.io/badge/-D3.js-F9A03C?style=flat-square&logo=d3.js&logoColor=white" /> -->
-<!--  <img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-</p> -->
-
-<!--        <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=naseemkhandev&show_icons=true&locale=en&layout=compact" alt="naseemkhandev" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=naseemkhandev&show_icons=true&locale=en" alt="naseemkhandev" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=naseemkhandev&" alt="naseemkhandev" /></p>            -->
-<!-- <b> Let's Connect..!</b><img src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/handshake.gif" width ="80">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> -->
-
-<br/>
-
-<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width ="25"> &ensp;<b> Stats </b>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align=center>
-  <span><a href="https://naseemkhan.dev"><img width=330 src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=naseemkhandev&langs_count=8&layout=compact&theme=dark&border_radius=10&hide_border=true" alt="top langs" /></a></span>
-  <!-- <span><a href="https://naseemkhan.dev"><img height="180" src="https://github-readme-stats.vercel.app/api/wakatime?username=naseemkhandev&layout=compact&langs_count=6&theme=dark&border_radius=10&hide_border=true" /></a></span> -->
-  <span><a href="https://naseemkhan.dev"><img width=410  src="https://github-readme-stats-salesp07.vercel.app/api?username=naseemkhandev&count_private=true&show_icons=true&theme=dark&rank_icon=github&hide_border=true&border_radius=10" alt="readme stats" /></a></span>
-  <span><a href="https://naseemkhan.dev"><img width=430 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=naseemkhandev&count_private=true&theme=dark&hide_border=true&border_radius=10&card_width=495" alt="streak stats"/></a></span>
-</div>
-
-<!-- <div align=center>
-  <a href="https://app.daily.dev/naseemkhandev"><img src="https://api.daily.dev/devcards/v2/JTijJk0OjPKTv2UxX7PnG.png?type=default&r=qzs" width="356" alt="Naseem Khan's Dev Card"/></a>
-</div> -->
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<br/>
-
-<!-- <p align="center">Made with ❤️ in Pakistan</p>
-
-  <div align="center">
-      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=naseemkhandev&layout=compact&theme=shadow_blue&hide=Other&title_color=84C2C0&bg_color=00000000&text_color=DEDEDE&border_color=00000000">
-  <a href="https://github.com/naseemkhandev/naseemkhandev"><img alt="naseemkhandev's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=naseemkhandev&bg_color=RRGGBBAA&title_color=84C2C0&color=84C2C0&line=84C2C0&point=DEDEDE&hide_border=true&custom_title=Contribution⠀Graph" />
-  </a>
-  </div> -->

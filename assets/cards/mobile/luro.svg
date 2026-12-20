@@ -23,11 +23,11 @@
   </g>
 </svg>
   <g transform="translate(0 253)">
-  <text x="12" y="30" font-size="20" font-weight="bold">Luro</text>
-  <g class="tags"><g transform="translate(12 48)"><rect class="tag" width="70" height="22" rx="5"/><text x="7" y="15">Next.js</text></g>
-    <g transform="translate(87 48)"><rect class="tag" width="94" height="22" rx="5"/><text x="7" y="15">TypeScript</text></g>
-    <g transform="translate(186 48)"><rect class="tag" width="86" height="22" rx="5"/><text x="7" y="15">shadcn/ui</text></g></g>
-  <text x="12" y="98" font-size="16">Schedule social posts and</text>
-  <text x="12" y="119" font-size="16">compare campaign results.</text>
+  <text x="14" y="30" font-size="20" font-weight="bold">Luro</text>
+  <g class="tags"><g transform="translate(14 48)"><rect class="tag" width="70" height="22" rx="5"/><text x="7" y="15">Next.js</text></g>
+    <g transform="translate(89 48)"><rect class="tag" width="94" height="22" rx="5"/><text x="7" y="15">TypeScript</text></g>
+    <g transform="translate(188 48)"><rect class="tag" width="86" height="22" rx="5"/><text x="7" y="15">shadcn/ui</text></g></g>
+  <text x="14" y="98" font-size="16">Schedule social posts and</text>
+  <text x="14" y="119" font-size="16">compare campaign results.</text>
   </g>
 </svg>

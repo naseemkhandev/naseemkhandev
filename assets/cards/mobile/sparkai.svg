@@ -23,11 +23,11 @@
   </g>
 </svg>
   <g transform="translate(0 253)">
-  <text x="12" y="30" font-size="20" font-weight="bold">SparkAI</text>
-  <g class="tags"><g transform="translate(12 48)"><rect class="tag" width="54" height="22" rx="5"/><text x="7" y="15">React</text></g>
-    <g transform="translate(71 48)"><rect class="tag" width="62" height="22" rx="5"/><text x="7" y="15">Gemini</text></g>
-    <g transform="translate(138 48)"><rect class="tag" width="54" height="22" rx="5"/><text x="7" y="15">Clerk</text></g></g>
-  <text x="12" y="98" font-size="16">Draft articles, edit images and</text>
-  <text x="12" y="119" font-size="16">get feedback on your résumé.</text>
+  <text x="14" y="30" font-size="20" font-weight="bold">SparkAI</text>
+  <g class="tags"><g transform="translate(14 48)"><rect class="tag" width="54" height="22" rx="5"/><text x="7" y="15">React</text></g>
+    <g transform="translate(73 48)"><rect class="tag" width="62" height="22" rx="5"/><text x="7" y="15">Gemini</text></g>
+    <g transform="translate(140 48)"><rect class="tag" width="54" height="22" rx="5"/><text x="7" y="15">Clerk</text></g></g>
+  <text x="14" y="98" font-size="16">Draft articles, edit images and</text>
+  <text x="14" y="119" font-size="16">get feedback on your résumé.</text>
   </g>
 </svg>

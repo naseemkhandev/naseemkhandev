@@ -23,11 +23,11 @@
   </g>
 </svg>
   <g transform="translate(0 253)">
-  <text x="12" y="30" font-size="20" font-weight="bold">Verve</text>
-  <g class="tags"><g transform="translate(12 48)"><rect class="tag" width="70" height="22" rx="5"/><text x="7" y="15">Next.js</text></g>
-    <g transform="translate(87 48)"><rect class="tag" width="86" height="22" rx="5"/><text x="7" y="15">shadcn/ui</text></g>
-    <g transform="translate(178 48)"><rect class="tag" width="62" height="22" rx="5"/><text x="7" y="15">Motion</text></g></g>
-  <text x="12" y="98" font-size="16">Update prices and FAQs without</text>
-  <text x="12" y="119" font-size="16">editing React components.</text>
+  <text x="14" y="30" font-size="20" font-weight="bold">Verve</text>
+  <g class="tags"><g transform="translate(14 48)"><rect class="tag" width="70" height="22" rx="5"/><text x="7" y="15">Next.js</text></g>
+    <g transform="translate(89 48)"><rect class="tag" width="86" height="22" rx="5"/><text x="7" y="15">shadcn/ui</text></g>
+    <g transform="translate(180 48)"><rect class="tag" width="62" height="22" rx="5"/><text x="7" y="15">Motion</text></g></g>
+  <text x="14" y="98" font-size="16">Update prices and FAQs without</text>
+  <text x="14" y="119" font-size="16">editing React components.</text>
   </g>
 </svg>

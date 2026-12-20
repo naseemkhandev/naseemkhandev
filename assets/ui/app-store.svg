@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302.4" height="120" viewBox="0 0 100.8 40">
+  <style>
+    text { fill:#0969da; font:15px Arial,sans-serif }
+    @media (prefers-color-scheme:dark) { text { fill:#58a6ff } }
+  </style>
+  <style>
+    .frame { fill:none; stroke:#d1d9e0 }
+    @media (prefers-color-scheme:dark) { .frame { stroke:#3d444d } }
+  </style>
+  <path class="frame" d="M0 39.5 H100.8"/>
+<text x="0" y="20" style="fill:#8b949e">·</text>
+  <text x="16" y="20" text-decoration="underline">App Store</text>
+</svg>

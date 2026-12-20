@@ -12,9 +12,7 @@ const projects = read('PROJECTS.md').split(/^### /m).slice(1).map(section => {
   const [, description] = section.match(/<p>([^<]+)<\/p>/);
   const destinations = [...section.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)]
     .map(([, href, label]) => ({ href, label: label.replaceAll('&nbsp;', ' ') }));
-  const study = destinations.find(d => d.href === primary && /^(Case study|Web)$/i.test(d.label));
-  const live = destinations.find(d => /^Live /i.test(d.label));
-  const actions = [study && { ...study, label: 'Case study' }, live].filter(Boolean);
+  const actions = destinations.sort((a,b) => Number(b.href === primary) - Number(a.href === primary));
   if (!actions.length) throw Error('No project links for ' + title);
   return { title, id, actions, tech, description };
 });
@@ -45,8 +43,8 @@ function renderCard({ title, id, description, tech }, mobile) {
   const height = 253 + (mobile ? 142 : 136);
   const tagsY = mobile ? 48 : 42;
   const label = mobile
-    ? `<text x="12" y="30" font-size="20" font-weight="bold">${escape(title)}</text>`
-    : `<text x="12" y="26" font-size="16"><tspan font-weight="bold">${escape(title)}</tspan><tspan font-size="13">　·　${escape(categories[id])}</tspan></text>`;
+    ? `<text x="14" y="30" font-size="20" font-weight="bold">${escape(title)}</text>`
+    : `<text x="14" y="26" font-size="16"><tspan font-weight="bold">${escape(title)}</tspan><tspan font-size="13">　·　${escape(categories[id])}</tspan></text>`;
   const words = description.split(' ');
   const splits = words.slice(1).map((_, i) => [
     words.slice(0, i + 1).join(' '), words.slice(i + 1).join(' ')
@@ -55,7 +53,7 @@ function renderCard({ title, id, description, tech }, mobile) {
   const lines = description.length <= 38 ? [description] :
     splits.sort((a, b) => longest(a) - longest(b))[0];
   if (longest(lines) > 38) throw Error('Shorten the description for ' + title);
-  let x = 12;
+  let x = 14;
   const badges = tech.map(name => {
     const width = name.length * 8 + 14;
     const badge = `<g transform="translate(${x} ${tagsY})"><rect class="tag" width="${width}" height="22" rx="5"/><text x="7" y="15">${escape(name)}</text></g>`;
@@ -80,7 +78,7 @@ function renderCard({ title, id, description, tech }, mobile) {
   <g transform="translate(0 253)">
   ${label}
   <g class="tags">${badges.join('\n    ')}</g>
-  ${lines.map((line,i) => `<text x="12" y="${tagsY + 50 + i * 21}" font-size="16">${escape(line)}</text>`).join('\n  ')}
+  ${lines.map((line,i) => `<text x="14" y="${tagsY + 50 + i * 21}" font-size="16">${escape(line)}</text>`).join('\n  ')}
   </g>
 </svg>
 `;
@@ -90,8 +88,9 @@ function renderCard({ title, id, description, tech }, mobile) {
 function linkLabel(label, percent, first, last) {
   const width = 420 * percent / 100;
   const x = first ? 14 : 16;
-  const file = 'assets/ui/' + label.toLowerCase().replaceAll(' ', '-') + (percent === 100 ? '-full' : '') + '.svg';
-  write(file, `<svg xmlns="http://www.w3.org/2000/svg" width="${width * 3}" height="120" viewBox="0 0 ${width} 40">
+  const variant = percent === 100 ? '-full' : last && percent !== 74 ? '-' + percent : '';
+  const file = 'assets/ui/' + label.toLowerCase().replaceAll(' ', '-') + variant + '.svg';
+  write(file, `<svg xmlns="http://www.w3.org/2000/svg" width="${percent * 126 / 10}" height="120" viewBox="0 0 ${width} 40">
   <style>
     text { fill:#0969da; font:15px Arial,sans-serif }
     @media (prefers-color-scheme:dark) { text { fill:#58a6ff } }
@@ -99,9 +98,7 @@ function linkLabel(label, percent, first, last) {
   ${border}
   <path class="frame" d="M0 39.5 H${width}${first ? ' M.5 0 V40' : ''}${last ? ` M${width - .5} 0 V40` : ''}"/>
 ${!first ? '<text x="0" y="20" style="fill:#8b949e">·</text>' : ''}
-  <text x="  ${border}
-  <path class="frame" d="M0 39.5 H${width}${first ? ' M.5 0 V40' : ''}${last ? ` M${width - .5} 0 V40` : ''}"/>
-${!first ? 16 : 12}" y="20">${escape(label)}</text>
+  <text x="${x}" y="20" text-decoration="underline">${escape(label)}</text>
 </svg>
 `);
   return file;
@@ -121,8 +118,12 @@ function card(project, mobile) {
 }
 
 function footer({ title, actions }, mobile) {
+  // Use even percentages so desktop links occupy whole percentages of the row.
+  let remaining = 100;
   return actions.map(({ href, label }, index) => {
-    const share = actions.length === 1 ? 100 : [26, 74][index];
+    const share = index === actions.length - 1 ? remaining : 2 * (label.length + 3);
+    remaining -= share;
+    if (share <= 0) throw Error('Too many links for ' + title);
     return linkedImage(href, linkLabel(label, share, index === 0, index === actions.length - 1),
       title + ' — ' + label, mobile ? share : share / 2, mobile);
   }).join('');

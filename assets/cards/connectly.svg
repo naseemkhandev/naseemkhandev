@@ -23,11 +23,11 @@
   </g>
 </svg>
   <g transform="translate(0 253)">
-  <text x="12" y="26" font-size="16"><tspan font-weight="bold">Connectly</tspan><tspan font-size="13">　·　Social platform</tspan></text>
-  <g class="tags"><g transform="translate(12 42)"><rect class="tag" width="70" height="22" rx="5"/><text x="7" y="15">Next.js</text></g>
-    <g transform="translate(87 42)"><rect class="tag" width="62" height="22" rx="5"/><text x="7" y="15">Prisma</text></g>
-    <g transform="translate(154 42)"><rect class="tag" width="94" height="22" rx="5"/><text x="7" y="15">PostgreSQL</text></g></g>
-  <text x="12" y="92" font-size="16">Follow creators and get live</text>
-  <text x="12" y="113" font-size="16">notifications about comments.</text>
+  <text x="14" y="26" font-size="16"><tspan font-weight="bold">Connectly</tspan><tspan font-size="13">　·　Social platform</tspan></text>
+  <g class="tags"><g transform="translate(14 42)"><rect class="tag" width="70" height="22" rx="5"/><text x="7" y="15">Next.js</text></g>
+    <g transform="translate(89 42)"><rect class="tag" width="62" height="22" rx="5"/><text x="7" y="15">Prisma</text></g>
+    <g transform="translate(156 42)"><rect class="tag" width="94" height="22" rx="5"/><text x="7" y="15">PostgreSQL</text></g></g>
+  <text x="14" y="92" font-size="16">Follow creators and get live</text>
+  <text x="14" y="113" font-size="16">notifications about comments.</text>
   </g>
 </svg>

@@ -30,14 +30,14 @@ function renderCard({ title, id, description, tech, href }, index) {
   return { href, src, alt: [title, description, tech].join(' — ') };
 }
 
-function grid(cards, { featured = false } = {}) {
+function grid(cards) {
   const rows = [];
   for (let i = 0; i < cards.length; i += 2) {
     const pair = cards.slice(i, i + 2);
     rows.push(pair.map(({ href, src, alt }) => {
-      const img = `<img src="${src}" width="${pair.length === 1 ? 100 : featured ? 49 : 50}%" alt="${escape(alt)}" />`;
+      const img = `<img src="${src}" width="${pair.length === 1 ? 100 : 50}%" alt="${escape(alt)}" />`;
       return `<a href="${escape(href)}"><picture><source media="(max-width: 767px)" srcset="${src}" width="100%" />${img}</picture></a>`;
-    }).join(featured ? ' ' : ''));
+    }).join(''));
   }
   return '<p align="center">\n  ' + rows.join('<br />\n  ') + '\n</p>';
 }
@@ -53,7 +53,7 @@ if (!region.test(md) || !cards.length) throw Error('Check the showcase markers a
 write('README.md', md.replace(region, `<!-- showcase:start -->
 ## Featured
 
-${grid(featured, { featured: true })}
+${grid(featured)}
 
 ## Projects
 

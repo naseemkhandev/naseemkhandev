@@ -19,7 +19,7 @@ I’m **Naseem Khan**, a **full-stack developer** with **3+ years** of experienc
 ## Featured
 
 <p align="center">
-  <a href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/book-a-call.svg" width="100%" /><img src="assets/featured-section/book-a-call.svg" width="49%" alt="Book a Free 30-Minute Call — Cal.com" /></picture></a> <a href="https://naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/visit-our-website.svg" width="100%" /><img src="assets/featured-section/visit-our-website.svg" width="49%" alt="Visit My Website — naseemkhan.dev" /></picture></a>
+  <a href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/book-a-call.svg" width="100%" /><img src="assets/featured-section/book-a-call.svg" width="50%" alt="Book a Free 30-Minute Call — Cal.com" /></picture></a><a href="https://naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/visit-our-website.svg" width="100%" /><img src="assets/featured-section/visit-our-website.svg" width="50%" alt="Visit My Website — naseemkhan.dev" /></picture></a>
 </p>
 
 ## Projects

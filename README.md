@@ -24,6 +24,14 @@ I’ve spent **3+ years** building web and mobile apps, from restaurant ordering
   <a href="#lets-collaborate">Collaborate</a>
 </p>
 
+## Featured
+
+<p align="center"><a
+  href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="assets/featured-section/book-a-call.svg" width="49%" alt="Book a Free 30-Minute Call — Cal.com"/></picture></a> <a
+  href="https://naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="assets/featured-section/visit-our-website.svg" width="49%" alt="Visit Our Website — Naseem Khan Portfolio"/></picture></a><a
+  href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="assets/featured-section/book-a-call.svg" width="100%" alt="Book a Free 30-Minute Call — Cal.com"/></picture></a> <a
+  href="https://naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="assets/featured-section/visit-our-website.svg" width="100%" alt="Visit Our Website — Naseem Khan Portfolio"/></picture></a></p>
+
 ## Engineering at Visric
 
 <p><img src="assets/impact.svg" width="100%" alt="Across Visric platforms, 1,000+ daily active users, 40% lower API response time and 50% shorter deployments." /></p>

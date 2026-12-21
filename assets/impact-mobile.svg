@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="162" viewBox="0 0 400 162" font-family="Arial,sans-serif">
+  <title>Engineering at Visric</title>
+  <defs><linearGradient id="violet"><stop stop-color="#421989"/><stop offset="1" stop-color="#190e36"/></linearGradient></defs>
+  <rect width="400" height="162" rx="14" fill="url(#violet)"/>
+  <path d="M18 54H382M18 108H382" stroke="#b38bff" opacity=".35"/>
+  <g font-size="24" font-weight="bold" fill="white">
+    <text x="20" y="35">1,000+</text><text x="20" y="89">40%</text><text x="20" y="143">50%</text>
+  </g>
+  <g font-size="16" fill="#e2d4ff">
+    <text x="126" y="33">Daily active users</text><text x="126" y="87">Lower API response time</text><text x="126" y="141">Shorter deployments</text>
+  </g>
+</svg>

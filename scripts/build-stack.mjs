@@ -13,46 +13,49 @@ const groups = [
 ];
 
 const assets = new URL('../assets/', import.meta.url);
-const escape = text => text.replaceAll('&', '&amp;');
+// React and React Native share a mark. Show it once, keeping both names accessible.
+const logos = new Map();
+for (const [, skills] of groups) {
+  for (const [id, name] of skills) {
+    logos.set(id, logos.has(id) ? logos.get(id) + ' / ' + name : name);
+  }
+}
 
 function build(mobile) {
   const width = mobile ? 400 : 900;
-  const height = mobile ? 86 : 66;
-  const size = mobile ? 44 : 48;
-  const definitions = new Map();
-  const rows = groups.map(([category, skills], index) => {
-    const tiles = skills.map(([id, name], column) => {
-      if (!definitions.has(id)) {
-        const svg = readFileSync(new URL('stack/' + id + '.svg', assets), 'utf8').trim();
-        definitions.set(id, '<g id="tile-' + id + '">' + svg + '</g>');
-      }
-      const x = (mobile ? 12 : 196) + column * (size + (mobile ? 9 : 12));
-      const y = mobile ? 32 : 9;
-      return `    <g transform="translate(${x} ${y}) scale(${size / 48})"><title>${escape(name)}</title><use href="#tile-${id}"/></g>`;
-    });
-    return `  <g transform="translate(0 ${index * height})">
-    <rect class="${index % 2 ? 'alt' : 'base'}" width="${width}" height="${height}" stroke-width="0.8"/>
-    <text x="${mobile ? 12 : 18}" y="${mobile ? 22 : 39}">${escape(category)}</text>
-${tiles.join('\n')}
-  </g>`;
-  });
-  const total = height * rows.length;
-  const output = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${total}" width="${width}" height="${total}">
-  <title>Technology stack</title>
-  <style>
-    text { font: 600 16px Arial, sans-serif; fill: #1f2328 }
-    .base, .alt { fill: white; stroke: #d1d9e0 }
-    .alt { fill: #f6f8fa }
-    @media (prefers-color-scheme: dark) {
-      text { fill: #f0f6fc }
-      .base, .alt { fill: #0d1117; stroke: #3d444d }
-      .alt { fill: #151b23 }
+  const columns = mobile ? 6 : 11;
+  const size = mobile ? 48 : 60;
+  const gap = mobile ? 14 : 18;
+  const padding = mobile ? 20 : 26;
+  const rows = Math.ceil(logos.size / columns);
+  const height = padding * 2 + rows * (size + gap) - gap;
+  const entries = [...logos];
+  const tiles = [];
+  let offset = 0;
+  for (let row = 0; row < rows; row++) {
+    // Balance the rows so the last logo never sits alone.
+    const count = Math.ceil((entries.length - offset) / (rows - row));
+    const left = (width - count * (size + gap) + gap) / 2;
+    for (let col = 0; col < count; col++) {
+      const [id, name] = entries[offset++];
+      const logo = readFileSync(new URL('stack/' + id + '.svg', assets), 'utf8').trim();
+      const x = left + col * (size + gap);
+      const y = padding + row * (size + gap);
+      tiles.push(`  <g transform="translate(${x} ${y}) scale(${size / 48})">
+    <title>${name.replaceAll('&', '&amp;')}</title>
+    ${logo}
+  </g>`);
     }
-  </style>
+  }
+  const output = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">
+  <title>Technology stack</title>
   <defs>
-${[...definitions.values()].join('\n')}
+    <linearGradient id="stack" x2="90%" y2="70%">
+      <stop stop-color="#49208a"/><stop offset=".55" stop-color="#281947"/><stop offset="1" stop-color="#15121e"/>
+    </linearGradient>
   </defs>
-${rows.join('\n')}
+  <rect width="${width}" height="${height}" rx="18" fill="url(#stack)"/>
+${tiles.join('\n')}
 </svg>
 `;
   writeFileSync(new URL(mobile ? 'stack-mobile.svg' : 'stack.svg', assets), output);

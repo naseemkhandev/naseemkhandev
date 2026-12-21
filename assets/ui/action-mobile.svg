@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="36" viewBox="0 0 97 36">
+  <title>Mobile</title>
+  <rect width="100%" height="100%" rx="10" fill="#291456"/>
+  <path d="M14 23l10-10m-9 0h9v9" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="35" y="23" font-family="Arial,sans-serif" font-weight="bold" font-size="14" fill="white">Mobile</text>
+</svg>

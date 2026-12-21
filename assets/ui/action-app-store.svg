@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="36" viewBox="0 0 121 36">
+  <title>App Store</title>
+  <rect width="100%" height="100%" rx="10" fill="#692bcd"/>
+  <path d="M14 23l10-10m-9 0h9v9" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="35" y="23" font-family="Arial,sans-serif" font-weight="bold" font-size="14" fill="white">App Store</text>
+</svg>

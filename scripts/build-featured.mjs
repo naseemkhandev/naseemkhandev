@@ -1,32 +1,29 @@
-// Run with node scripts/build-featured.mjs when the supplied PNGs change.
-import { readFileSync, writeFileSync } from 'node:fs';
+// Requires cwebp. Run node scripts/build-featured.mjs after replacing the PNGs.
+import { execFileSync } from 'node:child_process';
+import { writeFileSync } from 'node:fs';
 
 const folder = new URL('../assets/featured-section/', import.meta.url);
-for (const [name, title, source] of [
+const cards = [
   ['book-a-call', 'Book a Free 30-Minute Call', 'Cal.com'],
-  ['visit-our-website', 'Visit Our Website', 'Naseem Khan Portfolio'],
-]) {
-  const image = readFileSync(new URL(name + '.png', folder)).toString('base64');
-  writeFileSync(new URL(name + '.svg', folder), `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="915" viewBox="0 0 400 305">
-  <title>${title} — ${source}</title>
-  <style>
-    text { font: 13px Arial, sans-serif; fill: #59636e }
-    .title { font-size: 16px; font-weight: bold; fill: #1f2328 }
-    .card { fill: white; stroke: #d1d9e0 }
-    .header { fill: #f6f8fa }
-    @media (prefers-color-scheme: dark) {
-      text { fill: #aaa }
-      .title { fill: #eee }
-      .card { fill: #000; stroke: #3d444d }
-      .header { fill: #1b1f23 }
-    }
-  </style>
-  <rect class="card" x="1" y="1" width="398" height="303" rx="10"/>
-  <path class="header" d="M1.5 43V11Q1.5 1.5 11 1.5H389Q398.5 1.5 398.5 11V43Z"/>
-  <text x="15" y="27">Link</text>
-  <image x="1.5" y="43" width="397" height="206" preserveAspectRatio="xMidYMid slice" xlink:href="data:image/png;base64,${image}"/>
-  <text class="title" x="15" y="273">${title}</text>
-  <text x="15" y="293">${source}</text>
-</svg>
-`);
+  ['visit-our-website', 'Visit My Website', 'naseemkhan.dev'],
+];
+
+for (const [index, [name, title, source]] of cards.entries()) {
+  const image = execFileSync('cwebp', [
+    '-quiet', '-resize', '760', '0', '-q', '92', name + '.png', '-o', '-',
+  ], { cwd: folder }).toString('base64');
+  // Reserve four units on each inside edge to separate adjacent cards.
+  const card = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384" height="278" viewBox="${index ? -4 : 0} 0 384 278" font-family="Arial,sans-serif">
+  <title>${title}</title>
+  <clipPath id="frame"><rect width="380" height="266" rx="12"/></clipPath>
+  <g clip-path="url(#frame)">
+    <rect width="380" height="266" fill="#1c1234"/>
+    <image width="380" height="197" overflow="hidden" preserveAspectRatio="xMidYMid slice" xlink:href="data:image/webp;base64,${image}"/>
+  </g>
+  <rect x=".5" y=".5" width="379" height="265" rx="12" stroke="#674a93" fill="none"/>
+  <text x="16" y="225" fill="white" font-weight="bold" font-size="18">${title}</text>
+  <path d="M350 224l12 -12m-11 0h11v11" stroke="#cfacff" stroke-width="2" fill="none"/>
+  <text x="16" y="250" font-size="13" fill="#d4b4ff">${source}</text>
+</svg>\n`;
+  writeFileSync(new URL(name + '.svg', folder), card);
 }

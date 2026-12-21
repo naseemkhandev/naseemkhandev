@@ -2,39 +2,54 @@
   <img src="assets/banner.png" width="100%" alt="Naseem Khan — Full-stack software development and cybersecurity engineering. Application security, DevSecOps and cloud security." />
 </a>
 
-<h1 align="center">Naseem Khan</h1>
-
 <p align="center">
-  <b>Full-stack developer at Visric Technologies</b> &nbsp;·&nbsp; Rawalpindi, Pakistan
+  <b>Full Stack Developer at Visric Technologies</b><br />
+  Rawalpindi, Pakistan
 </p>
 
 <p align="center">
-  <a href="https://naseemkhan.dev"><img src="assets/ui/portfolio.svg" width="96" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/naseemkhann"><img src="assets/ui/linkedin.svg" width="96" alt="LinkedIn" /></a>
-  <a href="mailto:hello@naseemkhan.dev"><img src="assets/ui/email.svg" width="96" alt="Email me" /></a>
+  <a href="https://naseemkhan.dev"><picture><source media="(max-width: 360px)" srcset="assets/ui/portfolio.svg" width="84" height="25" /><img src="assets/ui/portfolio.svg" width="96" alt="Portfolio" /></picture></a>
+  <a href="https://linkedin.com/in/naseemkhann"><picture><source media="(max-width: 360px)" srcset="assets/ui/linkedin.svg" width="84" height="25" /><img src="assets/ui/linkedin.svg" width="96" alt="LinkedIn" /></picture></a>
+  <a href="mailto:hello@naseemkhan.dev"><picture><source media="(max-width: 360px)" srcset="assets/ui/email.svg" width="84" height="25" /><img src="assets/ui/email.svg" width="96" alt="Email me" /></picture></a>
 </p>
 
-I’ve spent **3+ years** building web and mobile apps, from restaurant ordering systems to [BulkUp AI](https://apps.apple.com/app/id6778008524), an iOS app that turns meal photos into a nutrition log. My security work focuses on API permissions and automated checks before deployment.
+I’m **Naseem Khan**, a **full-stack developer** with **3+ years** of experience building web and mobile apps. My projects range from restaurant ordering systems to [BulkUp AI](https://apps.apple.com/app/id6778008524), an iOS app that estimates calories and macros from a meal photo. My security work focuses on access control and automated checks before deployment.
 
-<p align="center">
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#client-work">Client work</a> &nbsp;·&nbsp;
-  <a href="#stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#engineering-notes">Writing</a> &nbsp;·&nbsp;
-  <a href="#lets-collaborate">Collaborate</a>
-</p>
-
+<!-- showcase:start -->
 ## Featured
 
-<p align="center"><a
-  href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="assets/featured-section/book-a-call.svg" width="49%" alt="Book a Free 30-Minute Call — Cal.com"/></picture></a> <a
-  href="https://naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="assets/featured-section/visit-our-website.svg" width="49%" alt="Visit Our Website — Naseem Khan Portfolio"/></picture></a><a
-  href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="assets/featured-section/book-a-call.svg" width="100%" alt="Book a Free 30-Minute Call — Cal.com"/></picture></a> <a
-  href="https://naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="assets/featured-section/visit-our-website.svg" width="100%" alt="Visit Our Website — Naseem Khan Portfolio"/></picture></a></p>
+<p align="center">
+  <a href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/book-a-call.svg" width="100%" /><img src="assets/featured-section/book-a-call.svg" width="49%" alt="Book a Free 30-Minute Call — Cal.com" /></picture></a> <a href="https://naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/visit-our-website.svg" width="100%" /><img src="assets/featured-section/visit-our-website.svg" width="49%" alt="Visit My Website — naseemkhan.dev" /></picture></a>
+</p>
+
+## Projects
+
+<p align="center">
+  <a href="https://naseemkhan.dev/projects/bulkupai"><picture><source media="(max-width: 767px)" srcset="assets/cards/bulkupai.svg" width="100%" /><img src="assets/cards/bulkupai.svg" width="50%" alt="BulkUp AI — Estimate calories and macros from a meal photo on your iPhone. — React Native · Convex · OpenAI" /></picture></a><a href="https://naseemkhan.dev/projects/autovinted"><picture><source media="(max-width: 767px)" srcset="assets/cards/autovinted.svg" width="100%" /><img src="assets/cards/autovinted.svg" width="50%" alt="AutoVinted — Publish a listing across 24 regional Vinted sites from one dashboard. — Next.js · MongoDB · Chrome MV3" /></picture></a><br />
+  <a href="https://naseemkhan.dev/projects/slimqook"><picture><source media="(max-width: 767px)" srcset="assets/cards/slimqook.svg" width="100%" /><img src="assets/cards/slimqook.svg" width="50%" alt="SlimQook — Explore a private chef’s menu with layered photography and optional motion. — React · Tailwind CSS · Motion" /></picture></a><a href="https://naseemkhan.dev/projects/forever"><picture><source media="(max-width: 767px)" srcset="assets/cards/forever.svg" width="100%" /><img src="assets/cards/forever.svg" width="50%" alt="Forever Buy — Shop for clothes, track orders and pay with Stripe or Razorpay. — React · Node.js · MongoDB · Docker" /></picture></a><br />
+  <a href="https://naseemkhan.dev/projects/rapidchat"><picture><source media="(max-width: 767px)" srcset="assets/cards/rapidchat.svg" width="100%" /><img src="assets/cards/rapidchat.svg" width="50%" alt="RapidChat — Share photos in private chats and see which friends are online. — React · Node.js · Socket.IO" /></picture></a><a href="https://naseemkhan.dev/projects/sparkai"><picture><source media="(max-width: 767px)" srcset="assets/cards/sparkai.svg" width="100%" /><img src="assets/cards/sparkai.svg" width="50%" alt="SparkAI — Draft articles, edit images and get feedback on your résumé. — React · Gemini · Clerk" /></picture></a>
+</p>
+
+<details>
+<summary><b>Explore more projects</b></summary>
+
+<p align="center">
+  <a href="https://naseemkhan.dev/projects/connectly"><picture><source media="(max-width: 767px)" srcset="assets/cards/connectly.svg" width="100%" /><img src="assets/cards/connectly.svg" width="50%" alt="Connectly — Follow creators and get notified when someone comments on a post. — Next.js · Prisma · PostgreSQL" /></picture></a><a href="https://naseemkhan.dev/projects/connectme"><picture><source media="(max-width: 767px)" srcset="assets/cards/connectme.svg" width="100%" /><img src="assets/cards/connectme.svg" width="50%" alt="ConnectMe — Build a professional profile and share updates with your network. — React · Express · MongoDB" /></picture></a><br />
+  <a href="https://naseemkhan.dev/projects/swiftcart"><picture><source media="(max-width: 767px)" srcset="assets/cards/swiftcart.svg" width="100%" /><img src="assets/cards/swiftcart.svg" width="50%" alt="SwiftCart — Order electronics and pay by card or choose cash on delivery. — Next.js · Stripe · Inngest" /></picture></a><a href="https://naseemkhan.dev/projects/verve"><picture><source media="(max-width: 767px)" srcset="assets/cards/verve.svg" width="100%" /><img src="assets/cards/verve.svg" width="50%" alt="Verve — Edit prices and FAQs without changing the React components. — Next.js · shadcn/ui · Motion" /></picture></a><br />
+  <a href="https://naseemkhan.dev/projects/vetra"><picture><source media="(max-width: 767px)" srcset="assets/cards/vetra.svg" width="100%" /><img src="assets/cards/vetra.svg" width="50%" alt="Vetra — Preview how a team can organize projects through animated product demos. — Next.js · Tailwind CSS · Motion" /></picture></a><a href="https://naseemkhan.dev/projects/luro"><picture><source media="(max-width: 767px)" srcset="assets/cards/luro.svg" width="100%" /><img src="assets/cards/luro.svg" width="50%" alt="Luro — Schedule social posts and compare campaign results in one dashboard. — Next.js · TypeScript · shadcn/ui" /></picture></a>
+</p>
+
+</details>
+
+<p align="center">
+  <a href="PROJECTS.md"><b>View all projects</b></a> &nbsp;·&nbsp;
+  <a href="https://naseemkhan.dev/projects"><b>Explore my portfolio ↗</b></a>
+</p>
+<!-- showcase:end -->
 
 ## Engineering at Visric
 
-<p><img src="assets/impact.svg" width="100%" alt="Across Visric platforms, 1,000+ daily active users, 40% lower API response time and 50% shorter deployments." /></p>
+<img src="assets/impact.svg" width="100%" alt="Across Visric platforms, 1,000+ daily active users, 40% lower API response time and 50% shorter deployments." />
 
 I joined Visric as a frontend developer in December 2023 and moved into full-stack development in March 2025. I work on **Craiveco** for restaurants and **Ultra Healers** for healthcare.
 
@@ -47,106 +62,14 @@ I joined Visric as a frontend developer in December 2023 and moved into full-sta
 
 </details>
 
-## Featured projects
-
-Open a case study or try the live project. [All project links](PROJECTS.md)
-
-<!-- Generated by scripts/build-projects.mjs from PROJECTS.md. Up to 767px: one full-width mobile card. Above 767px: two 50% desktop cards. -->
-<p><a
-  href="https://naseemkhan.dev/projects/bulkupai"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/bulkupai.svg" width="100%" alt="BulkUp AI — Estimate calories and macros from a photo of your meal. — React Native, Convex, OpenAI"/></picture></a><a
-  href="https://naseemkhan.dev/projects/bulkupai"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/web.svg" width="12%" alt="BulkUp AI — Web"/></picture></a><a
-  href="https://naseemkhan.dev/projects/bulkupaimobile"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/mobile.svg" width="18%" alt="BulkUp AI — Mobile"/></picture></a><a
-  href="https://apps.apple.com/app/id6778008524"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/app-store.svg" width="24%" alt="BulkUp AI — App Store"/></picture></a><a
-  href="https://bulkupai.com"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site-46.svg" width="46%" alt="BulkUp AI — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/bulkupai"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/bulkupai.svg" width="50%" alt="BulkUp AI — Estimate calories and macros from a photo of your meal. — React Native, Convex, OpenAI"/></picture></a><a
-  href="https://naseemkhan.dev/projects/autovinted"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/autovinted.svg" width="50%" alt="AutoVinted — Publish product listings across 24 regional Vinted sites. — Next.js, MongoDB, Chrome MV3"/></picture></a><a
-  href="https://naseemkhan.dev/projects/bulkupai"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/web.svg" width="6%" alt="BulkUp AI — Web"/></picture></a><a
-  href="https://naseemkhan.dev/projects/bulkupaimobile"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/mobile.svg" width="9%" alt="BulkUp AI — Mobile"/></picture></a><a
-  href="https://apps.apple.com/app/id6778008524"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/app-store.svg" width="12%" alt="BulkUp AI — App Store"/></picture></a><a
-  href="https://bulkupai.com"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site-46.svg" width="23%" alt="BulkUp AI — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/autovinted"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="AutoVinted — Case study"/></picture></a><a
-  href="https://vinted-seller-automation-dashboard.vercel.app"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-dashboard.svg" width="37%" alt="AutoVinted — Live dashboard"/></picture></a><a
-  href="https://naseemkhan.dev/projects/autovinted"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/autovinted.svg" width="100%" alt="AutoVinted — Publish product listings across 24 regional Vinted sites. — Next.js, MongoDB, Chrome MV3"/></picture></a><a
-  href="https://naseemkhan.dev/projects/autovinted"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="AutoVinted — Case study"/></picture></a><a
-  href="https://vinted-seller-automation-dashboard.vercel.app"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-dashboard.svg" width="74%" alt="AutoVinted — Live dashboard"/></picture></a><a
-  href="https://naseemkhan.dev/projects/slimqook"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/slimqook.svg" width="100%" alt="SlimQook — Layered food photography with a reduced-motion option. — React, Tailwind CSS, Motion"/></picture></a><a
-  href="https://naseemkhan.dev/projects/slimqook"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="SlimQook — Case study"/></picture></a><a
-  href="https://slimqook.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="SlimQook — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/slimqook"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/slimqook.svg" width="50%" alt="SlimQook — Layered food photography with a reduced-motion option. — React, Tailwind CSS, Motion"/></picture></a><a
-  href="https://naseemkhan.dev/projects/forever"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/forever.svg" width="50%" alt="Forever Buy — Track orders and pay with Stripe or Razorpay. — React, Node.js, MongoDB, Docker"/></picture></a><a
-  href="https://naseemkhan.dev/projects/slimqook"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="SlimQook — Case study"/></picture></a><a
-  href="https://slimqook.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="SlimQook — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/forever"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="Forever Buy — Case study"/></picture></a><a
-  href="https://forever.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-store.svg" width="37%" alt="Forever Buy — Live store"/></picture></a><a
-  href="https://naseemkhan.dev/projects/forever"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/forever.svg" width="100%" alt="Forever Buy — Track orders and pay with Stripe or Razorpay. — React, Node.js, MongoDB, Docker"/></picture></a><a
-  href="https://naseemkhan.dev/projects/forever"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="Forever Buy — Case study"/></picture></a><a
-  href="https://forever.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-store.svg" width="74%" alt="Forever Buy — Live store"/></picture></a><a
-  href="https://naseemkhan.dev/projects/rapidchat"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/rapidchat.svg" width="100%" alt="RapidChat — Share photos in private chats and see who’s online. — React, Node.js, Socket.IO"/></picture></a><a
-  href="https://naseemkhan.dev/projects/rapidchat"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="RapidChat — Case study"/></picture></a><a
-  href="https://rapidchat.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="RapidChat — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/rapidchat"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/rapidchat.svg" width="50%" alt="RapidChat — Share photos in private chats and see who’s online. — React, Node.js, Socket.IO"/></picture></a><a
-  href="https://naseemkhan.dev/projects/sparkai"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/sparkai.svg" width="50%" alt="SparkAI — Draft articles, edit images and get feedback on your résumé. — React, Gemini, Clerk"/></picture></a><a
-  href="https://naseemkhan.dev/projects/rapidchat"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="RapidChat — Case study"/></picture></a><a
-  href="https://rapidchat.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="RapidChat — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/sparkai"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="SparkAI — Case study"/></picture></a><a
-  href="https://sparkai.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="SparkAI — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/sparkai"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/sparkai.svg" width="100%" alt="SparkAI — Draft articles, edit images and get feedback on your résumé. — React, Gemini, Clerk"/></picture></a><a
-  href="https://naseemkhan.dev/projects/sparkai"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="SparkAI — Case study"/></picture></a><a
-  href="https://sparkai.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="SparkAI — Live site"/></picture></a></p>
-
-<details>
-<summary><b>Explore more projects</b> · Social networks, commerce and design</summary>
-
-<p><a
-  href="https://naseemkhan.dev/projects/connectly"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/connectly.svg" width="100%" alt="Connectly — Follow creators and get live notifications about comments. — Next.js, Prisma, PostgreSQL"/></picture></a><a
-  href="https://naseemkhan.dev/projects/connectly"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="Connectly — Case study"/></picture></a><a
-  href="https://connectly.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="Connectly — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/connectly"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/connectly.svg" width="50%" alt="Connectly — Follow creators and get live notifications about comments. — Next.js, Prisma, PostgreSQL"/></picture></a><a
-  href="https://naseemkhan.dev/projects/connectme"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/connectme.svg" width="50%" alt="ConnectMe — Build a professional profile and share updates with peers. — React, Express, MongoDB"/></picture></a><a
-  href="https://naseemkhan.dev/projects/connectly"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="Connectly — Case study"/></picture></a><a
-  href="https://connectly.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="Connectly — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/connectme"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="ConnectMe — Case study"/></picture></a><a
-  href="https://connectme.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="ConnectMe — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/connectme"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/connectme.svg" width="100%" alt="ConnectMe — Build a professional profile and share updates with peers. — React, Express, MongoDB"/></picture></a><a
-  href="https://naseemkhan.dev/projects/connectme"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="ConnectMe — Case study"/></picture></a><a
-  href="https://connectme.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="ConnectMe — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/swiftcart"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/swiftcart.svg" width="100%" alt="SwiftCart — Manage electronics orders and accept cards or cash on delivery. — Next.js, Stripe, Inngest"/></picture></a><a
-  href="https://naseemkhan.dev/projects/swiftcart"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="SwiftCart — Case study"/></picture></a><a
-  href="https://swiftcart.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="SwiftCart — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/swiftcart"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/swiftcart.svg" width="50%" alt="SwiftCart — Manage electronics orders and accept cards or cash on delivery. — Next.js, Stripe, Inngest"/></picture></a><a
-  href="https://naseemkhan.dev/projects/verve"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/verve.svg" width="50%" alt="Verve — Update prices and FAQs without editing React components. — Next.js, shadcn/ui, Motion"/></picture></a><a
-  href="https://naseemkhan.dev/projects/swiftcart"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="SwiftCart — Case study"/></picture></a><a
-  href="https://swiftcart.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="SwiftCart — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/verve"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="Verve — Case study"/></picture></a><a
-  href="https://verve.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="Verve — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/verve"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/verve.svg" width="100%" alt="Verve — Update prices and FAQs without editing React components. — Next.js, shadcn/ui, Motion"/></picture></a><a
-  href="https://naseemkhan.dev/projects/verve"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="Verve — Case study"/></picture></a><a
-  href="https://verve.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="Verve — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/vetra"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/vetra.svg" width="100%" alt="Vetra — Animated previews show how teams can manage projects. — Next.js, Tailwind CSS, Motion"/></picture></a><a
-  href="https://naseemkhan.dev/projects/vetra"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="Vetra — Case study"/></picture></a><a
-  href="https://vetra.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="Vetra — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/vetra"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/vetra.svg" width="50%" alt="Vetra — Animated previews show how teams can manage projects. — Next.js, Tailwind CSS, Motion"/></picture></a><a
-  href="https://naseemkhan.dev/projects/luro"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/luro.svg" width="50%" alt="Luro — Schedule social posts and compare campaign results. — Next.js, TypeScript, shadcn/ui"/></picture></a><a
-  href="https://naseemkhan.dev/projects/vetra"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="Vetra — Case study"/></picture></a><a
-  href="https://vetra.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="Vetra — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/luro"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="13%" alt="Luro — Case study"/></picture></a><a
-  href="https://luro.naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="37%" alt="Luro — Live site"/></picture></a><a
-  href="https://naseemkhan.dev/projects/luro"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/cards/mobile/luro.svg" width="100%" alt="Luro — Schedule social posts and compare campaign results. — Next.js, TypeScript, shadcn/ui"/></picture></a><a
-  href="https://naseemkhan.dev/projects/luro"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/case-study.svg" width="26%" alt="Luro — Case study"/></picture></a><a
-  href="https://luro.naseemkhan.dev"><picture><source media="(min-width: 768px)" srcset="assets/ui/empty.svg" width="0" height="0"/><img align="top" src="https://raw.githubusercontent.com/naseemkhandev/naseemkhandev/56bf7df4553cfb3c3f53d7c89e7589bf74d0f6e4/assets/ui/live-site.svg" width="74%" alt="Luro — Live site"/></picture></a></p>
-
-</details>
-
-<p align="center"><a href="https://naseemkhan.dev/projects"><b>View the full portfolio ↗</b></a></p>
-
-## Client work
+## Client Work
 
 **10+ projects delivered** &nbsp;·&nbsp; **Top Rated on Upwork** &nbsp;·&nbsp; **100% Job Success Score**
 
-I worked with clients through Upwork and Fiverr from August 2024 to March 2026.
+From August 2024 to March 2026, I built subscription dashboards, learning games and agency tools for clients on Upwork and Fiverr.
 
 **[WebSamurais ↗](https://websamurais.com)** &nbsp;·&nbsp; <sub>SUBSCRIPTION BILLING</sub><br />
-Three Stripe plans with monthly or annual billing, plus a dashboard for invoices, files and support tickets.
+Customers can choose monthly or annual billing across three Stripe plans and manage invoices, files and support tickets in one dashboard.
 
 **[Ilmi Pro ↗](https://ilmipro.com)** &nbsp;·&nbsp; <sub>EDUCATION</sub><br />
 Children play games in three languages across four subjects. Parents can track progress through 30 levels.
@@ -154,35 +77,26 @@ Children play games in three languages across four subjects. Parents can track p
 **[Tekiyo ↗](https://tekiyo.fr)** &nbsp;·&nbsp; <sub>AGENCY WORKFLOW</sub><br />
 Clients complete a multilingual, 14-step brief and export it as a PDF. The agency manages projects in a dashboard.
 
-## Stack
+## Tech Stack
 
 <!-- Brand marks from SVG Logos (github.com/gilbarbara/logos) and Simple Icons (simpleicons.org) via Iconify. -->
 <!-- Rebuild with node scripts/build-stack.mjs -->
 <picture>
-  <source media="(max-width: 700px)" srcset="assets/stack-mobile.svg" />
+  <source media="(max-width: 767px)" srcset="assets/stack-mobile.svg" />
   <img src="assets/stack.svg" width="100%" alt="TypeScript, JavaScript, Python, C++, HTML5, CSS; React, Next.js, Redux, Tailwind CSS, Vite; React Native, Expo; Node.js, Express, NestJS, Socket.IO, Apache Kafka, NGINX; PostgreSQL, MongoDB, MySQL, Redis, Supabase, Prisma, Convex; Firebase Auth, Clerk, JWT, Zod; Docker, AWS, GitHub Actions, Vercel, Cloudflare, Linux, Git; OpenAI API, Google Gemini, LangChain, n8n, Zapier, Make.com, Chrome Manifest V3" />
 </picture>
 
-## Education and community
+## Education and Community
 
 I earned a **BS in Computer Science** from Pir Mehr Ali Shah Arid Agriculture University Rawalpindi in 2025. As a volunteer with the Aridian Array Software Society, I organized and hosted hands-on workshops for students. At Visric, I’ve also mentored junior developers on building reusable React components.
 
 [View certifications and training in AWS, MongoDB, React and NestJS →](https://naseemkhan.dev/certificates)
 
-## Engineering notes
+## Engineering Notes
 
 - [Building a real-time multiplayer cursor canvas](https://naseemkhan.dev/blogs/building-a-real-time-multiplayer-cursor-canvas) — How to sync cursors across browsers with React, WebSockets and Zustand.
 - [Next.js vs. Remix vs. Astro](https://naseemkhan.dev/blogs/next-js-vs-remix-vs-astro-the-ultimate-matrix) — How I compare frameworks when choosing one for a web project.
 
----
+## Let’s Work Together
 
-<h2 align="center">Let's collaborate</h2>
-
-<p align="center">
-  I’m open to collaborating on <b>web and mobile apps, developer tools and workflow automation</b>.<br />
-  Tell me what you’re building and which part you’d like to tackle together.
-</p>
-
-<p align="center">
-  <a href="mailto:hello@naseemkhan.dev">hello@naseemkhan.dev</a> · <a href="https://linkedin.com/in/naseemkhann">LinkedIn</a> · <a href="https://naseemkhan.dev">naseemkhan.dev</a>
-</p>
+I’m open to projects involving **web and mobile apps, developer tools and workflow automation**. Tell me what you’re building and where you need help. [Email me](mailto:hello@naseemkhan.dev) or [connect on LinkedIn](https://linkedin.com/in/naseemkhann).

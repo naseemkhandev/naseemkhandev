@@ -14,7 +14,7 @@
   <g transform="translate(18 260)" fill="#d4b4ff" font-size="14">
     <text font-size="20" font-weight="bold" fill="white" y="31">AutoVinted</text>
     <path stroke="#cfacff" stroke-width="2" fill="none" d="M364 30l13-13m-12 0h12v12"/>
-    <text y="57" font-size="15" fill="#eee8fa">Publish a listing across 24 regional Vinted</text>
+    <text y="57" font-size="15" fill="#eee8fa">Automate cross-posting to 24 regional Vinted</text>
     <text y="78" font-size="15" fill="#eee8fa">sites from one dashboard.</text>
     <text y="106">Next.js · MongoDB · Chrome MV3</text>
   </g>

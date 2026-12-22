@@ -9,7 +9,8 @@ const groups = [
   ["Data", [["postgresql", "PostgreSQL"], ["mongodb-icon", "MongoDB"], ["mysql-icon", "MySQL"], ["redis", "Redis"], ["supabase-icon", "Supabase"], ["prisma", "Prisma"], ["convex", "Convex"]]],
   ["Auth & validation", [["firebase-icon", "Firebase Auth"], ["clerk-icon", "Clerk"], ["jwt-icon", "JWT"], ["zod", "Zod"]]],
   ["Cloud & DevOps", [["docker-icon", "Docker"], ["aws", "AWS"], ["github-actions", "GitHub Actions"], ["vercel-icon", "Vercel"], ["cloudflare-icon", "Cloudflare"], ["linux-tux", "Linux"], ["git-icon", "Git"]]],
-  ["AI & automation", [["openai-icon", "OpenAI API"], ["google-gemini-icon", "Google Gemini"], ["langchain-icon", "LangChain"], ["n8n-icon", "n8n"], ["zapier-icon", "Zapier"], ["make", "Make.com"], ["chrome", "Chrome Manifest V3"]]],
+  ["AI agents & LLMs", [["openai-icon", "OpenAI API"], ["claude-icon", "Anthropic Claude"], ["google-gemini-icon", "Google Gemini"], ["langchain-icon", "LangChain"]]],
+  ["Automation", [["n8n-icon", "n8n"], ["zapier-icon", "Zapier"], ["make", "Make.com"], ["chrome", "Chrome Manifest V3"]]],
 ];
 
 const assets = new URL('../assets/', import.meta.url);

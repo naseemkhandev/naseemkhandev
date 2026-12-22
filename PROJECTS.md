@@ -1,10 +1,12 @@
 # All Projects
 
-<a href="https://naseemkhan.dev"><img src="assets/banner.png" width="100%" alt="Naseem Khan — Full-stack development and cybersecurity" /></a>
+<a href="https://naseemkhan.dev"><img src="assets/banner.png" width="100%" alt="Naseem Khan — Full-Stack Software Engineer | SaaS, AI integration, AI agents and workflow automation" /></a>
 
 [← Back to profile](README.md#projects) · [Featured work](#featured-work) · [More projects](#more-projects) · [Full portfolio ↗](https://naseemkhan.dev/projects)
 
 ## Featured Work
+
+For **AI integration**, start with [BulkUp AI](#bulkup-ai) for meal analysis or [SparkAI](#sparkai) for writing and image tools. For **workflow automation**, see how [AutoVinted](#autovinted) handles cross-posting across regional marketplaces.
 
 ### BulkUp AI
 
@@ -22,7 +24,7 @@
 
 ### AutoVinted
 
-<p>Publish a listing across 24 regional Vinted sites from one dashboard.</p>
+<p>Automate cross-posting to 24 regional Vinted sites from one dashboard.</p>
 
 <p><code>Next.js</code> <code>MongoDB</code> <code>Chrome MV3</code></p>
 
@@ -34,15 +36,15 @@
 
 ---
 
-### SlimQook
+### SparkAI
 
-<p>Explore a private chef’s menu with layered photography and optional motion.</p>
+<p>Draft articles with Gemini, edit images and get feedback on your résumé.</p>
 
-<p><code>React</code> <code>Tailwind CSS</code> <code>Motion</code></p>
+<p><code>React</code> <code>Gemini</code> <code>Clerk</code></p>
 
-<a href="https://naseemkhan.dev/projects/slimqook"><img src="assets/work/slimqook.svg" width="100%" alt="SlimQook homepage featuring a private chef preparing a dish" /></a>
+<a href="https://naseemkhan.dev/projects/sparkai"><img src="assets/work/sparkai.svg" width="100%" alt="SparkAI homepage with AI creation tools" /></a>
 
-<p align="center"><a href="https://naseemkhan.dev/projects/slimqook"><img src="assets/ui/action-case-study.svg" width="114" alt="Case study" /></a> <a href="https://slimqook.naseemkhan.dev"><img src="assets/ui/action-live-site.svg" width="106" alt="Live site" /></a></p>
+<p align="center"><a href="https://naseemkhan.dev/projects/sparkai"><img src="assets/ui/action-case-study.svg" width="114" alt="Case study" /></a> <a href="https://sparkai.naseemkhan.dev"><img src="assets/ui/action-live-site.svg" width="106" alt="Live site" /></a></p>
 
 [↑ Back to top](#all-projects)
 
@@ -50,7 +52,7 @@
 
 ### Forever Buy
 
-<p>Shop for clothes, track orders and pay with Stripe or Razorpay.</p>
+<p>Save your cart, track orders and pay with Stripe or Razorpay.</p>
 
 <p><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Docker</code></p>
 
@@ -76,15 +78,15 @@
 
 ---
 
-### SparkAI
+### SlimQook
 
-<p>Draft articles, edit images and get feedback on your résumé.</p>
+<p>Explore a private chef’s menu with layered photography and optional motion.</p>
 
-<p><code>React</code> <code>Gemini</code> <code>Clerk</code></p>
+<p><code>React</code> <code>Tailwind CSS</code> <code>Motion</code></p>
 
-<a href="https://naseemkhan.dev/projects/sparkai"><img src="assets/work/sparkai.svg" width="100%" alt="SparkAI homepage with AI creation tools" /></a>
+<a href="https://naseemkhan.dev/projects/slimqook"><img src="assets/work/slimqook.svg" width="100%" alt="SlimQook homepage featuring a private chef preparing a dish" /></a>
 
-<p align="center"><a href="https://naseemkhan.dev/projects/sparkai"><img src="assets/ui/action-case-study.svg" width="114" alt="Case study" /></a> <a href="https://sparkai.naseemkhan.dev"><img src="assets/ui/action-live-site.svg" width="106" alt="Live site" /></a></p>
+<p align="center"><a href="https://naseemkhan.dev/projects/slimqook"><img src="assets/ui/action-case-study.svg" width="114" alt="Case study" /></a> <a href="https://slimqook.naseemkhan.dev"><img src="assets/ui/action-live-site.svg" width="106" alt="Live site" /></a></p>
 
 [↑ Back to top](#all-projects)
 

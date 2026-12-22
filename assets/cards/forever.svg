@@ -14,7 +14,7 @@
   <g transform="translate(18 260)" fill="#d4b4ff" font-size="14">
     <text font-size="20" font-weight="bold" fill="white" y="31">Forever Buy</text>
     <path stroke="#cfacff" stroke-width="2" fill="none" d="M364 30l13-13m-12 0h12v12"/>
-    <text y="57" font-size="15" fill="#eee8fa">Shop for clothes, track orders and pay with</text>
+    <text y="57" font-size="15" fill="#eee8fa">Save your cart, track orders and pay with</text>
     <text y="78" font-size="15" fill="#eee8fa">Stripe or Razorpay.</text>
     <text y="106">React · Node.js · MongoDB · Docker</text>
   </g>

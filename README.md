@@ -15,6 +15,14 @@
 
 I’m **Naseem Khan**, a full-stack software engineer with **3+ years** of experience building SaaS platforms and mobile apps. I work primarily with **React, Next.js, TypeScript and Node.js**. At Visric, I build software that helps restaurant teams manage orders and healthcare teams run their daily operations.
 
+<!-- featured:start -->
+## Featured
+
+<p align="center">
+  <a href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/book-a-call.svg" width="100%" /><img src="assets/featured-section/book-a-call.svg" width="50%" alt="Book a Free 30-Minute Call — Cal.com" /></picture></a><a href="https://naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/visit-our-website.svg" width="100%" /><img src="assets/featured-section/visit-our-website.svg" width="50%" alt="Visit My Website — naseemkhan.dev" /></picture></a>
+</p>
+<!-- featured:end -->
+
 ## AI Agents and Workflow Automation
 
 I built [BulkUp AI](https://apps.apple.com/app/id6778008524) for people trying to gain weight. Take a photo of a meal and the app estimates calories and macros. For [AutoVinted](PROJECTS.md#autovinted), I tackled a different kind of repetitive work. Sellers can publish one listing across 24 regional sites from a single dashboard.
@@ -22,12 +30,6 @@ I built [BulkUp AI](https://apps.apple.com/app/id6778008524) for people trying t
 I use **n8n, Zapier and Make** to connect apps through APIs and webhooks. I’m exploring how **AI agents** powered by models like **Anthropic’s Claude** can use those same APIs to retrieve information, choose the next step and ask for approval before taking action.
 
 <!-- showcase:start -->
-## Featured
-
-<p align="center">
-  <a href="https://cal.com/naseemkhan/personal-portfolio-meet?overlayCalendar=true"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/book-a-call.svg" width="100%" /><img src="assets/featured-section/book-a-call.svg" width="50%" alt="Book a Free 30-Minute Call — Cal.com" /></picture></a><a href="https://naseemkhan.dev"><picture><source media="(max-width: 767px)" srcset="assets/featured-section/visit-our-website.svg" width="100%" /><img src="assets/featured-section/visit-our-website.svg" width="50%" alt="Visit My Website — naseemkhan.dev" /></picture></a>
-</p>
-
 ## Projects
 
 <p align="center">

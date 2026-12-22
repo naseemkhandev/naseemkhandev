@@ -48,13 +48,14 @@ const featured = [
 ];
 const cards = projects.map(renderCard);
 const md = read('README.md');
+const featuredRegion = /<!-- featured:start -->[\s\S]*?<!-- featured:end -->/;
 const region = /<!-- showcase:start -->[\s\S]*?<!-- showcase:end -->/;
-if (!region.test(md) || !cards.length) throw Error('Check the showcase markers and project list');
-write('README.md', md.replace(region, `<!-- showcase:start -->
+if (!featuredRegion.test(md) || !region.test(md) || !cards.length) throw Error('Check the showcase markers and project list');
+write('README.md', md.replace(featuredRegion, `<!-- featured:start -->
 ## Featured
 
 ${grid(featured)}
-
+<!-- featured:end -->`).replace(region, `<!-- showcase:start -->
 ## Projects
 
 ${grid(cards.slice(0, 6))}
